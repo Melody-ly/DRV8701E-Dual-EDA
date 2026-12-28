@@ -1,0 +1,116 @@
+{
+  "files": {
+    "panel/Panel1.epan2": {
+      "ok": true,
+      "summary": {
+        "error": 0,
+        "warning": 0,
+        "info": 0,
+        "byCode": {}
+      },
+      "problems": []
+    },
+    "pcb/PCB1.epcb2": {
+      "ok": true,
+      "summary": {
+        "error": 0,
+        "warning": 0,
+        "info": 1,
+        "byCode": {
+          "REF_UNVERIFIABLE": 1
+        }
+      },
+      "problems": [
+        {
+          "severity": "info",
+          "code": "REF_UNVERIFIABLE",
+          "message": "META.board=\"e65efd884b14d079\" 指向工程内另一份文档；本文件不含该文档，无法校验",
+          "field": "board",
+          "value": "e65efd884b14d079",
+          "docIndex": 42,
+          "docUuid": "825d7eb50bc4848d",
+          "docType": "PCB",
+          "recordIndex": 1188,
+          "fileLine": 1189,
+          "offset": 340942,
+          "type": "META",
+          "id": "META"
+        }
+      ]
+    },
+    "sch/Schematic1/P1.esch2": {
+      "ok": true,
+      "summary": {
+        "error": 0,
+        "warning": 0,
+        "info": 1,
+        "byCode": {
+          "REF_UNVERIFIABLE": 1
+        }
+      },
+      "problems": [
+        {
+          "severity": "info",
+          "code": "REF_UNVERIFIABLE",
+          "message": "META.schematic=\"97b42222395e02d5\" 指向工程内另一份文档；本文件不含该文档，无法校验",
+          "field": "schematic",
+          "value": "97b42222395e02d5",
+          "docIndex": 44,
+          "docUuid": "ff46cdc8c250ed18",
+          "docType": "SCH_PAGE",
+          "recordIndex": 1241,
+          "fileLine": 1242,
+          "offset": 405352,
+          "type": "META",
+          "id": "META"
+        }
+      ]
+    },
+    "sch/Schematic1/Schematic1.ecfg": {
+      "ok": true,
+      "summary": {
+        "error": 0,
+        "warning": 0,
+        "info": 1,
+        "byCode": {
+          "REF_UNVERIFIABLE": 1
+        }
+      },
+      "problems": [
+        {
+          "severity": "info",
+          "code": "REF_UNVERIFIABLE",
+          "message": "META.board=\"e65efd884b14d079\" 指向工程内另一份文档；本文件不含该文档，无法校验",
+          "field": "board",
+          "value": "e65efd884b14d079",
+          "docIndex": 0,
+          "docUuid": "97b42222395e02d5",
+          "docType": "SCH",
+          "recordIndex": 1,
+          "fileLine": 2,
+          "offset": 181,
+          "type": "META",
+          "id": "META"
+        }
+      ]
+    }
+  },
+  "sha256": {
+    "DRV8701E-Dual-R1.eprj3": "15fa2c3a237865a6303a01808972d363d2c5f975390fe8f236dc04560dee2d26",
+    "panel/Panel1.epan2": "ca82b4cfa8949411966fd898f8384f53952f0acb4337e31cdbee447e46735bb7",
+    "pcb/PCB1.epcb2": "0daf405df38e779c255b671e8a73d1421255834c7e6f78e749dc4ae06d206bad",
+    "sch/Schematic1/P1.esch2": "b7f76f6d9bc23dc5e94c8d93a2c49b89ab0b4188a426f7083be1bb559dc7552e",
+    "sch/Schematic1/Schematic1.ecfg": "a5bd1597c735a956274d8ac8583a7c8f6794e829444032e172d68c3e1e346803"
+  },
+  "copyEdits": {
+    "documentHeaders": 90,
+    "defaultCanvas": 2,
+    "publicLibraryLinks": 85,
+    "preferenceConfig": 1,
+    "display": 4,
+    "removedOrphanPourCache": 8,
+    "sheetSizeA2": 2,
+    "explicitSheetBorder": 1,
+    "strikeout": 38
+  }
+}

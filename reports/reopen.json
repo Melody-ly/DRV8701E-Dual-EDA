@@ -1,0 +1,261 @@
+{
+  "schematic": {
+    "count": 94,
+    "pins": 374,
+    "matched": 374,
+    "nets": 68,
+    "errors": [],
+    "drc": [
+      {
+        "type": "warn",
+        "rule": "ATTRMATCHCODE",
+        "primitives": [
+          {
+            "name": "J1($1I3)"
+          },
+          {
+            "name": "C1($1I4)"
+          },
+          {
+            "name": "C3($1I6)"
+          },
+          {
+            "name": "C7($1I12)"
+          },
+          {
+            "name": "C9($1I41)"
+          },
+          {
+            "name": "C10($1I42)"
+          },
+          {
+            "name": "C11($1I43)"
+          },
+          {
+            "name": "C12($1I44)"
+          },
+          {
+            "name": "J11($1I50)"
+          },
+          {
+            "name": "C21($1I51)"
+          },
+          {
+            "name": "C23($1I53)"
+          },
+          {
+            "name": "C27($1I59)"
+          },
+          {
+            "name": "C29($1I88)"
+          },
+          {
+            "name": "C30($1I89)"
+          },
+          {
+            "name": "C31($1I90)"
+          },
+          {
+            "name": "C32($1I91)"
+          }
+        ]
+      }
+    ],
+    "overlap": {
+      "checkedCount": 94,
+      "overlaps": [],
+      "uncheckedComponents": []
+    }
+  },
+  "layerIds": {
+    "active": [
+      1,
+      2,
+      15,
+      16
+    ],
+    "stack": [
+      1,
+      15,
+      16,
+      2
+    ]
+  },
+  "stackup": [
+    {
+      "layerId": 3,
+      "layerName": "Top Silkscreen Layer",
+      "layerType": "TOP_SILK",
+      "kind": "other",
+      "material": null,
+      "thicknessMil": 0,
+      "permittivity": 0
+    },
+    {
+      "layerId": 7,
+      "layerName": "Top Paste Mask Layer",
+      "layerType": "TOP_PASTE_MASK",
+      "kind": "other",
+      "material": null,
+      "thicknessMil": 0,
+      "permittivity": 0
+    },
+    {
+      "layerId": 5,
+      "layerName": "Top Solder Mask Layer",
+      "layerType": "TOP_SOLDER_MASK",
+      "kind": "other",
+      "material": "",
+      "thicknessMil": 0.394,
+      "permittivity": 3.3
+    },
+    {
+      "layerId": 1,
+      "layerName": "Top Layer",
+      "layerType": "TOP",
+      "kind": "copper",
+      "material": null,
+      "thicknessMil": 1.379,
+      "permittivity": 0
+    },
+    {
+      "layerId": 361,
+      "layerName": "Dielectric1",
+      "layerType": "SUBSTRATE",
+      "kind": "dielectric",
+      "material": "FR4",
+      "thicknessMil": 9.843,
+      "permittivity": 4.5
+    },
+    {
+      "layerId": 15,
+      "layerName": "Inner1",
+      "layerType": "SIGNAL",
+      "kind": "copper",
+      "material": null,
+      "thicknessMil": 1.3779999999999997,
+      "permittivity": 0
+    },
+    {
+      "layerId": 362,
+      "layerName": "Dielectric2",
+      "layerType": "SUBSTRATE",
+      "kind": "dielectric",
+      "material": "FR4",
+      "thicknessMil": 37.008,
+      "permittivity": 4.5
+    },
+    {
+      "layerId": 16,
+      "layerName": "Inner2",
+      "layerType": "SIGNAL",
+      "kind": "copper",
+      "material": null,
+      "thicknessMil": 1.3779999999999997,
+      "permittivity": 0
+    },
+    {
+      "layerId": 363,
+      "layerName": "Dielectric3",
+      "layerType": "SUBSTRATE",
+      "kind": "dielectric",
+      "material": "FR4",
+      "thicknessMil": 9.843,
+      "permittivity": 4.5
+    },
+    {
+      "layerId": 2,
+      "layerName": "Bottom Layer",
+      "layerType": "BOTTOM",
+      "kind": "copper",
+      "material": null,
+      "thicknessMil": 1.3779999999999997,
+      "permittivity": 0
+    },
+    {
+      "layerId": 6,
+      "layerName": "Bottom Solder Mask Layer",
+      "layerType": "BOT_SOLDER_MASK",
+      "kind": "other",
+      "material": "",
+      "thicknessMil": 0.394,
+      "permittivity": 3.3
+    },
+    {
+      "layerId": 8,
+      "layerName": "Bottom Paste Mask Layer",
+      "layerType": "BOT_PASTE_MASK",
+      "kind": "other",
+      "material": null,
+      "thicknessMil": 0,
+      "permittivity": 0
+    },
+    {
+      "layerId": 4,
+      "layerName": "Bottom Silkscreen Layer",
+      "layerType": "BOT_SILK",
+      "kind": "other",
+      "material": null,
+      "thicknessMil": 0,
+      "permittivity": 0
+    }
+  ],
+  "pads": {
+    "physical": 390,
+    "mismatch": []
+  },
+  "pcb": {
+    "nets": [],
+    "rats": {
+      "items": [],
+      "hasMore": false,
+      "total": 0
+    },
+    "d": {
+      "state": "passed",
+      "totalCount": 0,
+      "failedItems": 0,
+      "violations": [],
+      "checkedAt": 1798452901986,
+      "groups": [
+        {
+          "name": "Clearance Error",
+          "count": 0
+        },
+        {
+          "name": "Clearance Error in the same footprint",
+          "count": 0
+        },
+        {
+          "name": "Physical Error",
+          "count": 0
+        },
+        {
+          "name": "Differential Pair Error",
+          "count": 0
+        },
+        {
+          "name": "Connection Error",
+          "count": 0
+        },
+        {
+          "name": "Netlist Error",
+          "count": 0
+        },
+        {
+          "name": "Panel Interference",
+          "count": 0
+        },
+        {
+          "name": "Creepage Error",
+          "count": 0
+        }
+      ]
+    },
+    "lines": 552,
+    "vias": 468,
+    "fills": 84,
+    "pours": 4
+  },
+  "matchedAndConnected": true
+}

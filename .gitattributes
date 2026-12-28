@@ -1,0 +1,11 @@
+* text=auto eol=lf
+*.png binary
+*.jpg binary
+*.zip binary
+*.eprj3 -text
+*.epcb2 -text
+*.esch2 -text
+*.ecfg -text
+*.epan2 -text
+*.csv -text
+*.tsv -text
