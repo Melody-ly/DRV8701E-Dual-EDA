@@ -2,9 +2,93 @@
 
 #嘉立创EDA AI生态热身赛
 
-AI Agent 赛道 · 嘉立创 EDA 专业版 · OpenAI Codex
+**AI Agent 赛道 · OpenAI Codex · 嘉立创 EDA 专业版**
 
-面向智能车队的双路有刷电机控制板。智能体将工况翻译成通道约束，再用官方 CLI 在编辑器中放置、连接、同步和检查。工程目标为 12 V 电机和 3.3 V PH / PWM 控制。
+给智能车的左右两台 12 V 有刷电机各配一组独立全桥，用 3.3 V 方向信号和 PWM 调速。项目把中文工况转换为可以逐项核对的参数，在调用官方 CLI 绘图前检查电流口径、芯片脚号和双路网表。
 
-设计基线为每路持续 30 A，双路同时每路峰值 60 A，持续 1 s，每 60 s 一次。120 A 指两路在此时刻电机电流绝对值之和。设计与实物验收分开记录。工程处于原型开发阶段，尚无实测额定值，禁止直接接电池试车。
+[可编辑工程](hardware/DRV8701E-Dual-R1/)　·　[原理图大图](docs/schematic.png)　·　[PCB 大图](docs/pcb.png)　·　[BOM](BOM.csv)　·　[目标验收表](docs/acceptance.md)　·　[电气复核](docs/hardware.md)
+
+![嘉立创 EDA 专业版实录中的整板三维预览，两路功率级在上，控制接口在下](docs/board-3d.png)
+
+> **R1 是工程样机设计。** 每路持续 30 A，双路同时各 60 A 保持 1 s，每 60 s 一次。120 A 指这 1 秒内两台电机的电流绝对值之和。两路各有自己的电源端子。尚无实物温升、载流或保护动作记录。请先完成[台架检查](docs/hardware.md#投板与台架检查表)，严禁直接接电池做大电流试车。
+
+## 打开工程
+
+下载完整仓库并解压，保留工程目录中的五个文件和相对路径。在嘉立创 EDA 专业版打开 `hardware/DRV8701E-Dual-R1/DRV8701E-Dual-R1.eprj3`。原理图位于 Schematic1 的 P1，板图为 PCB1。建议保留一份未编辑副本用于检查。桌面客户端可能需要联网加载库模型。
+
+| 工程项目 | R1 回读结果 |
+| --- | --- |
+| 原理图 | 94 个器件、374 个引脚、68 个网络。引脚全部匹配，无重叠，保留 1 组 ATTRMATCHCODE 属性警告 |
+| PCB | 160 × 88 mm，6 个 3.2 mm 安装孔。390 个器件焊盘、552 段铜线、468 个过孔、84 个固定铜区、4 个内层铺铜区 |
+| 物理叠层 | 顶层、内层 1、内层 2、底层，铜厚各约 35 µm，合计板厚约 1.60 mm。生产工艺待板厂确认 |
+| 检查 | 首轮 54 项违规、10 条飞线。调整间距和排针连接后，原生 PCB DRC 通过，0 违规、0 失败项、0 飞线 |
+| 制造数据 | [四层 Gerber、坐标表及导出清单](cam/)，仅供审图。已比对四层图形、孔数、位号、朝向、飞针网名与焊盘位置 |
+
+首次绘制后，编辑器的活动信号层有四层，物理叠层仍只有两层。现版在独立副本中补齐内铜和介质，并固定重开后的 A2 图幅。仓库里的正式工程与从空工程重新绘制的版本都已关闭再打开复查。[复查证据](reports/compare.json)包含两次结果。录屏中的三维预览用于展示器件摆放和外观。
+
+## 运行三个案例
+
+安装 Python 3.10 或更新版本。下载仓库 ZIP 或执行以下命令。重放保存的模型输出只需 Python 标准库，离线检查不会打开或修改 EDA 工程。
+
+```powershell
+git clone https://github.com/Melody-ly/DRV8701E-Dual-EDA.git
+cd DRV8701E-Dual-EDA
+$env:PYTHONUTF8 = "1"
+python agent/check.py verify
+python -m unittest agent.test_check -v
+python eda/replay.py --dry-run
+python verify_release.py
+```
+
+最后一条命令检查未改动的交付包，包括模型记录、BOM、五个工程文件的校验值、已保存的 DRC 报告，以及从制版包读取的坐标和飞针数据。需要再次在编辑器里实际执行 DRC 时，请使用下节的 `inspect_board.py`。
+
+| 单独运行 | 输入变化 | 预期结果 |
+| --- | --- | --- |
+| `python agent/check.py nominal` | 整板合计 120 A，两路均分，1 s / 60 s | READY，退出 0。单路有效值 30.74 A，峰值段分流器发热 3.60 J |
+| `python agent/check.py pulse` | 峰值延长到 3000 ms | REVIEW，退出 3。单路有效值 32.17 A，分流器发热 10.80 J，暂停沿用旧设计 |
+| `python agent/check.py pin` | 把 PWM 指定到第 13 脚 | BLOCK，退出 2。指出 13 脚为 nSLEEP，PWM 应接 14 脚 EN，阻止写入 |
+
+`verify` 在三例都符合预期时返回 0。四组额外回归覆盖缺项、异常值、驱动引脚和桥臂连线。可通过 `python eda/replay.py --dry-run --request agent/records/pulse.json` 验证绘图入口同样会停在 REVIEW。
+
+## 使用模型和官方 CLI
+
+1. 安装[嘉立创 EDA 专业版桌面客户端](https://lceda.cn/page/download)和[官方 easyeda-cli Skill](https://github.com/easyeda/easyeda-cli-skill)。本项目实测 Windows、客户端 4.1.140.8cc86230。将官方技能文件夹安装到宿主技能目录，确认其中直接包含 SKILL.md 和 scripts。运行 `lceda-pro doctor` 和 `lceda-pro mode query` 核对客户端。
+2. 在已登录的 Codex 中打开本仓库，使用项目内的 [dual-drive 技能](.agents/skills/dual-drive/SKILL.md)。模型负责阅读中文规格，区分整板和单路电流、归一化时间、保留不一致的脚号。将输出保存为新的 JSON 后，运行 `python agent/check.py --request .local/request-001.json --json`。详细输入与命令见[模型复现说明](agent/README.md)。
+3. 通过检查后，如需重新绘图，准备以 `DRV8701E-Dual-` 开头的独立空工程，核实会话和工程 UUID。按[可见窗口绘制步骤](docs/replay.md)执行下列命令。会话检测或焊盘基线不一致时停止。绘制使用本版已经审查的拓扑、布局和走线，更换器件或工况需要重新评估。
+4. 保存并关闭新工程，按[独立重放说明](docs/reproduction.md)运行 `eda/finish.py` 和 `eda/inspect_board.py`。后处理针对本机版本和本项目，使用全新输出目录。下载本仓库已有的正式工程可以直接执行下面最后一条命令，跳过绘制和补层。
+
+```powershell
+python eda/replay.py --session "<新会话ID>" --project-id "<空工程UUID>" --request agent/records/nominal.json
+# 已经保存并关闭新工程后，另建一份校正过叠层的工程副本
+python eda/finish.py --source "<新重放工程的完整路径.eprj3>" --output .local/DRV8701E-Dual-R1
+python eda/inspect_board.py --project .local/DRV8701E-Dual-R1/DRV8701E-Dual-R1.eprj3 --output .local/verification
+# 或者直接核对仓库中的原始交付包
+python eda/inspect_board.py --project hardware/DRV8701E-Dual-R1/DRV8701E-Dual-R1.eprj3 --output .local/review
+```
+
+本次验证使用 OpenAI Codex 桌面宿主。宿主提供的模型版本标识为 `gpt-6.3-astra`，未单独报告底层快照号。已保存[三份中文输入](agent/prompts/)、[宿主输出和运行记录](agent/records/run.json)及[第二个空工程的重放日志](agent/records/replay.json)。本地案例会读取已保存的结构化输入。测试新的自然语言需求时须重新执行模型抽取。
+
+## 接线与功率路径
+
+![嘉立创 EDA 实操中完成丝印后的 PCB 正面画布](docs/pcb.png)
+
+| 连接 | 通道 A | 通道 B |
+| --- | --- | --- |
+| 独立 12 V 输入与回流 | J2 正、J3 负 | J12 正、J13 负 |
+| 电机两端 | J4 / J5 | J14 / J15 |
+| 控制排针 | J1 | J11 |
+
+排针从 1 到 8 为 GND、外供 3.3 V、PH、PWM、nSLEEP、nFAULT、SNSOUT、ADC。nSLEEP 拉高且 PWM 为低时桥臂制动。两路地在板上分网，控制系统仍需正确共地，防止动力回流经过控制排针。板上 “FUSE AT BUS” 提醒在外部母线各分支加熔断器。
+
+两颗 DRV8701E 各控制一套全桥，每个开关位置并联两只 CSD18540Q5B，逐管设置栅阻。分流器 1 mΩ，单独引出差分采样。评估基线只计 PCB 铜箔和过孔，没有加入铜排。每路使用 M5 接线端子封装，实物型号与额定值还需确认。
+
+- 在 20 ℃、35 µm 铜厚、0.25 mm 网格的简化模型下，A 路 60 A 正反向导通损耗约 25.18 / 23.88 W。影片采用 0.4 mm 网格，结果约 25.6 / 24.3 W。计算不含完整开关损耗、自动铺铜和端子接触电阻。
+- 典型限流斩波点约 62.36 A，器件容差可能使其低于 60 A。两只 470 µF 电解的纹波能力、分流器焊盘及端子温升均需验证。未集成支路熔断、反接或独立超温切断。
+- 设计参考、损耗模型和分阶段测试见[硬件说明](docs/hardware.md)。装配前逐项核实 J1、J11 与 14 只电容的库属性警告。
+
+## 演示与开源
+
+演示片约 4 分 33 秒。包括专窗实录、首轮检查与修改、真实布线和 3D 预览，使用合成中文旁白。视频由作者另行上传。[章节和验收依据](docs/acceptance.md)　·　[原片时间码](reports/shot-map.csv)　·　[媒体校验值](reports/media-checksums.json)　·　[活动主页](https://oshwhub.com/activities/ai-hardware-tool-ecosystem)
+
+本仓库原创程序、设计文件与文档使用 [MIT 许可证](LICENSE)。第三方器件库、符号、封装、模型、商标与引用资料的权利归原权利人，遵循各自许可。
 
