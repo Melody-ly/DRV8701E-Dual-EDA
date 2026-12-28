@@ -1,0 +1,76 @@
+{
+  "host": "OpenAI Codex desktop",
+  "thread_model_id": "gpt-6.3-astra",
+  "extraction": "Host agent read prompts and emitted JSON files in the current work session. No standalone CLI authentication or API transcript.",
+  "validation_started_utc": "2026-12-28T08:21:58.977610+00:00",
+  "python": "3.14.0a1",
+  "source_revision": "d6feebe",
+  "sha256": {
+    "design.json": "18b3cbb0fc0ea438f58d810a7ccb76cab1ce2c1cd7cee87bc394d76554c5e30e",
+    "agent/check.py": "aa62d9075aaa650a8d7833064dbcd6968d2464128f16d5caaf910fe8226e3ae8",
+    "agent/extract.txt": "7d91bd4a27b6115c13ead24d2fa2872a044a10d20d01cf0d924b41cf27bcedd9",
+    "agent/contract.json": "23712b5018c110cc74685ce38462912a7d584f7f30921eec676501975d362f5e",
+    "agent/prompts/nominal.txt": "f5f6fbb228528fd420dfb8444898e17ff813747a945ce3b6708c5d0e648a1dd2",
+    "agent/prompts/pulse.txt": "c7c298d0fafb41247e58f73124b59fc2ec1c8a28d4fab7dd988124b52bdcf141",
+    "agent/prompts/pin.txt": "4c45f3eebe7ac42a52ada13ee0788fe9dd557a61d679afafd777556e477d1d89",
+    "agent/records/nominal.json": "7f9f9dc0d02f2311e756a6c323422299af5c80f0e6798ca98e732a3c1c0766de",
+    "agent/records/pulse.json": "f38639586985a82b5eb8d7522ba1ed9423be2658bb9a6066a602414a0190016c",
+    "agent/records/pin.json": "377a8f4a60142d9271b2bf9ddf093715d71d47da4ddf3e81e97dcba9cc3b26c5"
+  },
+  "cases": [
+    {
+      "command": "python agent/check.py nominal --json",
+      "expected_exit": 0,
+      "exit": 0,
+      "result": {
+        "state": "READY",
+        "changes": {},
+        "netlist": {
+          "parts": 94,
+          "pins": 374
+        },
+        "metrics": {
+          "rms_a_each": 30.7409,
+          "shunt_avg_w_each": 0.945,
+          "shunt_pulse_j_each": 3.6,
+          "vref_v_typ": 1.2973,
+          "chop_a_typ": 62.365
+        }
+      }
+    },
+    {
+      "command": "python agent/check.py pulse --json",
+      "expected_exit": 3,
+      "exit": 3,
+      "result": {
+        "state": "REVIEW",
+        "changes": {
+          "pulse_s": [
+            1,
+            3
+          ]
+        },
+        "netlist": {
+          "parts": 94,
+          "pins": 374
+        },
+        "metrics": {
+          "rms_a_each": 32.1714,
+          "shunt_avg_w_each": 1.035,
+          "shunt_pulse_j_each": 10.8,
+          "vref_v_typ": 1.2973,
+          "chop_a_typ": 62.365
+        }
+      }
+    },
+    {
+      "command": "python agent/check.py pin --json",
+      "expected_exit": 2,
+      "exit": 2,
+      "result": {
+        "state": "BLOCK",
+        "reason": "pwm_pin 指向 13 脚 (nSLEEP)，应为 14 脚"
+      }
+    }
+  ]
+}
