@@ -1,0 +1,46 @@
+{
+  "initial": {
+    "state": "failed",
+    "checkedAt": 1798448603642,
+    "violations": 54,
+    "failedChecks": 0,
+    "breakdown": {
+      "Other Spacing": 34,
+      "No Connection": 20
+    },
+    "ratlines": 10,
+    "ratlineNets": [
+      "ADC_A",
+      "ADC_B",
+      "PH_A",
+      "PH_B",
+      "PWM_A",
+      "PWM_B",
+      "SLEEP_A",
+      "SLEEP_B",
+      "VIO_A",
+      "VIO_B"
+    ],
+    "geometry": {
+      "lines": 504,
+      "vias": 466,
+      "fills": 84,
+      "pours": 4
+    }
+  },
+  "revised": {
+    "state": "passed",
+    "checkedAt": 1798450734051,
+    "violations": 0,
+    "failedChecks": 0,
+    "breakdown": {},
+    "ratlines": 0,
+    "ratlineNets": [],
+    "geometry": {
+      "lines": 552,
+      "vias": 468,
+      "fills": 84,
+      "pours": 4
+    }
+  }
+}

@@ -1,0 +1,158 @@
+{
+  "scope": "Isolated blank desktop project replay. Before any physical-stack correction. No current or thermal measurements.",
+  "source_revision": "2aa5e1c",
+  "started_utc": "2026-12-28T09:58:37.990514+00:00",
+  "finished_utc": "2026-12-28T10:03:20.924666+00:00",
+  "elapsed_seconds": 282.934,
+  "editor": {
+    "cli": "lceda-pro",
+    "version": "4.1.140.8cc86230",
+    "runtime": "4.1.140",
+    "headless": true,
+    "mode": "HALF_OFFLINE",
+    "python": "3.14.0a1"
+  },
+  "command": "python eda/replay.py --session <ISOLATED_SESSION> --project-id <NEW_LOCAL_PROJECT>",
+  "input": "agent/records/nominal.json",
+  "exit": 0,
+  "stage_started_utc": {
+    "preflight": "2026-12-28T09:58:38+00:00",
+    "sch-frame": "2026-12-28T09:58:58+00:00",
+    "sch-place": "2026-12-28T09:59:20+00:00",
+    "sch-wire": "2026-12-28T10:00:28+00:00",
+    "sch-polish": "2026-12-28T10:01:30+00:00",
+    "sch-check": "2026-12-28T10:01:43+00:00",
+    "pcb-import": "2026-12-28T10:01:47+00:00",
+    "pcb-layout": "2026-12-28T10:02:05+00:00",
+    "pcb-layers": "2026-12-28T10:02:20+00:00",
+    "pcb-power": "2026-12-28T10:02:23+00:00",
+    "pcb-route": "2026-12-28T10:02:47+00:00",
+    "pcb-planes": "2026-12-28T10:03:05+00:00",
+    "pcb-art": "2026-12-28T10:03:09+00:00",
+    "pcb-check": "2026-12-28T10:03:16+00:00"
+  },
+  "initial": {
+    "blank": true,
+    "sch": 1,
+    "pages": 1,
+    "pcb": 1
+  },
+  "schematic": {
+    "count": 94,
+    "pins": 374,
+    "matched": 374,
+    "nets": 68,
+    "errors": [],
+    "drc": [
+      {
+        "type": "warn",
+        "rule": "ATTRMATCHCODE",
+        "refs": [
+          "C1",
+          "C3",
+          "C7",
+          "C9",
+          "C10",
+          "C11",
+          "C12",
+          "C21",
+          "C23",
+          "C27",
+          "C29",
+          "C30",
+          "C31",
+          "C32"
+        ]
+      }
+    ],
+    "overlap": {
+      "checkedCount": 94,
+      "overlaps": [],
+      "uncheckedComponents": []
+    }
+  },
+  "pcb": {
+    "part_count": 94,
+    "physical_pad_count": 390,
+    "pad_net_mismatches": 0,
+    "baseline_pad_check": "passed",
+    "final_readback": {
+      "lines": 552,
+      "vias": 468,
+      "fills": 84,
+      "pours": 4
+    },
+    "silk_strings": 48,
+    "rebuilt_pours": 4,
+    "drc": {
+      "state": "passed",
+      "totalCount": 0,
+      "failedItems": 0,
+      "groups": [
+        {
+          "name": "Clearance Error",
+          "count": 0
+        },
+        {
+          "name": "Clearance Error in the same footprint",
+          "count": 0
+        },
+        {
+          "name": "Physical Error",
+          "count": 0
+        },
+        {
+          "name": "Differential Pair Error",
+          "count": 0
+        },
+        {
+          "name": "Connection Error",
+          "count": 0
+        },
+        {
+          "name": "Netlist Error",
+          "count": 0
+        },
+        {
+          "name": "Panel Interference",
+          "count": 0
+        },
+        {
+          "name": "Creepage Error",
+          "count": 0
+        }
+      ]
+    },
+    "ratlines": 0,
+    "ratlines_truncated": false,
+    "logical_active_layer_ids": [
+      1,
+      2,
+      15,
+      16
+    ],
+    "physical_copper_layer_ids": [
+      1,
+      2
+    ],
+    "physical_stack_followup_required": true
+  },
+  "nonempty_guard_check": {
+    "rejected_nonempty": true,
+    "reason": "PCB already contains Component"
+  },
+  "session_status_after_run": "closed",
+  "source_sha256_lf": {
+    "design.json": "18b3cbb0fc0ea438f58d810a7ccb76cab1ce2c1cd7cee87bc394d76554c5e30e",
+    "agent/check.py": "aa62d9075aaa650a8d7833064dbcd6968d2464128f16d5caaf910fe8226e3ae8",
+    "agent/records/nominal.json": "7f9f9dc0d02f2311e756a6c323422299af5c80f0e6798ca98e732a3c1c0766de",
+    "eda/replay.py": "06446e71b68b2a16994dd5e4a2be255e2a13f70e51c119f8613b7368f17bc7e7",
+    "eda/sch.js": "429c3a04f6eadf83a583bd1086b674d055b74b67c4b1c857b8cc86459d8ff6b7",
+    "eda/pcb.js": "09e1a902bfd65748b378a1b181345ccf3b6b74c2a0e3bc20b2d56a52a2a2ff8d",
+    "eda/layout.py": "cf6d9d08700b24c1948b76d9b36903368679b5adcee72f86053e18e9301ef904",
+    "eda/power.py": "26e39ecdc190b8ddc7618b9f9027f2b27c029e726fa70940a891a5da2ba4a277",
+    "eda/signals.json": "687c5d7aade46752865d4216732a10dae0229d404817ca80593261f0ad7ad099",
+    "eda/pads.json": "e6d61eae2ae5144f6129b335588736948b4c0024c035789561b7368955ff1fc3",
+    "eda/art.json": "86cc7c7c04d9fffb42647443f2b4c61e2c9a0ab69788127479f679bee9aefb79"
+  }
+}
