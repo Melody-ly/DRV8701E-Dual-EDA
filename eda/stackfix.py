@@ -52,4 +52,3 @@ def patch(pcb_path):
         ref=orig if num>360 else records['LAYER_PHYS',2][2]
         add('LAYER_PHYS',num,dict(ref,zIndex=z,thickness=round(mm/0.0254,3)))
     p.write_bytes(('\n'.join(lines)+'\n').encode('utf-8'))
-

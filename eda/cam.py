@@ -103,4 +103,3 @@ def export(invoke,folder):
     result['checks']=verify_exports(folder)
     (folder/'manifest.json').write_text(json.dumps(result,indent=2,ensure_ascii=False)+'\n','utf8')
     return result
-
