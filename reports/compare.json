@@ -1,0 +1,300 @@
+{
+  "original": {
+    "sha256": {
+      "DRV8701E-Dual-R1.eprj3": "15fa2c3a237865a6303a01808972d363d2c5f975390fe8f236dc04560dee2d26",
+      "panel/Panel1.epan2": "ca82b4cfa8949411966fd898f8384f53952f0acb4337e31cdbee447e46735bb7",
+      "pcb/PCB1.epcb2": "0daf405df38e779c255b671e8a73d1421255834c7e6f78e749dc4ae06d206bad",
+      "sch/Schematic1/P1.esch2": "b7f76f6d9bc23dc5e94c8d93a2c49b89ab0b4188a426f7083be1bb559dc7552e",
+      "sch/Schematic1/Schematic1.ecfg": "a5bd1597c735a956274d8ac8583a7c8f6794e829444032e172d68c3e1e346803"
+    },
+    "layerIds": {
+      "active": [
+        1,
+        2,
+        15,
+        16
+      ],
+      "stack": [
+        1,
+        15,
+        16,
+        2
+      ]
+    },
+    "pads": {
+      "physical": 390,
+      "mismatch": []
+    },
+    "pcb": {
+      "nets": [],
+      "rats": {
+        "items": [],
+        "hasMore": false,
+        "total": 0
+      },
+      "d": {
+        "state": "passed",
+        "totalCount": 0,
+        "failedItems": 0,
+        "violations": [],
+        "checkedAt": 1798452993482,
+        "groups": [
+          {
+            "name": "Clearance Error",
+            "count": 0
+          },
+          {
+            "name": "Clearance Error in the same footprint",
+            "count": 0
+          },
+          {
+            "name": "Physical Error",
+            "count": 0
+          },
+          {
+            "name": "Differential Pair Error",
+            "count": 0
+          },
+          {
+            "name": "Connection Error",
+            "count": 0
+          },
+          {
+            "name": "Netlist Error",
+            "count": 0
+          },
+          {
+            "name": "Panel Interference",
+            "count": 0
+          },
+          {
+            "name": "Creepage Error",
+            "count": 0
+          }
+        ]
+      },
+      "lines": 552,
+      "vias": 468,
+      "fills": 84,
+      "pours": 4
+    },
+    "matchedAndConnected": true,
+    "cam": {
+      "copper": {
+        "GTL": {
+          "filename": "Gerber_TopLayer.GTL",
+          "regions": 44
+        },
+        "G1": {
+          "filename": "Gerber_InnerLayer1.G1",
+          "regions": 2
+        },
+        "G2": {
+          "filename": "Gerber_InnerLayer2.G2",
+          "regions": 12
+        },
+        "GBL": {
+          "filename": "Gerber_BottomLayer.GBL",
+          "regions": 30
+        }
+      },
+      "outline_mm": [
+        160,
+        88
+      ],
+      "drills": {
+        "NPTH_Through": 6,
+        "PTH_Through_Via": 468,
+        "PTH_Through": 540
+      },
+      "placed": 94,
+      "uniquePadLocations": 390,
+      "logicalPins": 374,
+      "distinctNets": 68,
+      "probeRecords": 462
+    },
+    "schematic": {
+      "count": 94,
+      "pins": 374,
+      "matched": 374,
+      "nets": 68,
+      "errors": [],
+      "overlap": {
+        "checkedCount": 94,
+        "overlaps": [],
+        "uncheckedComponents": []
+      },
+      "warnings": [
+        {
+          "rule": "ATTRMATCHCODE",
+          "components": [
+            "J1",
+            "C1",
+            "C3",
+            "C7",
+            "C9",
+            "C10",
+            "C11",
+            "C12",
+            "J11",
+            "C21",
+            "C23",
+            "C27",
+            "C29",
+            "C30",
+            "C31",
+            "C32"
+          ]
+        }
+      ]
+    }
+  },
+  "fromEmptyProject": {
+    "sha256": {
+      "DRV8701E-Dual-R1.eprj3": "4e842336cadf6dcc29b3eebcb16dd49de14ac0b2a4e296e749961988db4aa199",
+      "panel/Panel1.epan2": "51196beebb6c7ea356af06467261b89f67d1d878c7827dbcb673231fd9586136",
+      "pcb/PCB1.epcb2": "58378d83be0a3ebbb2f9bb2adb584ba4261916b47bb06a0c194177ef381aac92",
+      "sch/Schematic1/P1.esch2": "53bf630abaec779d967b1f303444c04d524122b5f6e046ba84551353f4d91101",
+      "sch/Schematic1/Schematic1.ecfg": "174be46f0ba7e00b9945e6bac49d02d4e38d9925d68bf64ccf73aa488e78205a"
+    },
+    "layerIds": {
+      "active": [
+        1,
+        2,
+        15,
+        16
+      ],
+      "stack": [
+        1,
+        15,
+        16,
+        2
+      ]
+    },
+    "pads": {
+      "physical": 390,
+      "mismatch": []
+    },
+    "pcb": {
+      "nets": [],
+      "rats": {
+        "items": [],
+        "hasMore": false,
+        "total": 0
+      },
+      "d": {
+        "state": "passed",
+        "totalCount": 0,
+        "failedItems": 0,
+        "violations": [],
+        "checkedAt": 1798452933312,
+        "groups": [
+          {
+            "name": "Clearance Error",
+            "count": 0
+          },
+          {
+            "name": "Clearance Error in the same footprint",
+            "count": 0
+          },
+          {
+            "name": "Physical Error",
+            "count": 0
+          },
+          {
+            "name": "Differential Pair Error",
+            "count": 0
+          },
+          {
+            "name": "Connection Error",
+            "count": 0
+          },
+          {
+            "name": "Netlist Error",
+            "count": 0
+          },
+          {
+            "name": "Panel Interference",
+            "count": 0
+          },
+          {
+            "name": "Creepage Error",
+            "count": 0
+          }
+        ]
+      },
+      "lines": 552,
+      "vias": 468,
+      "fills": 84,
+      "pours": 4
+    },
+    "matchedAndConnected": true,
+    "cam": {
+      "copper": {
+        "GTL": {
+          "filename": "Gerber_TopLayer.GTL",
+          "regions": 44
+        },
+        "G1": {
+          "filename": "Gerber_InnerLayer1.G1",
+          "regions": 2
+        },
+        "G2": {
+          "filename": "Gerber_InnerLayer2.G2",
+          "regions": 12
+        },
+        "GBL": {
+          "filename": "Gerber_BottomLayer.GBL",
+          "regions": 30
+        }
+      },
+      "outline_mm": [
+        160,
+        88
+      ],
+      "drills": {
+        "NPTH_Through": 6,
+        "PTH_Through_Via": 468,
+        "PTH_Through": 540
+      },
+      "placed": 94,
+      "uniquePadLocations": 390,
+      "logicalPins": 374,
+      "distinctNets": 68,
+      "probeRecords": 462
+    },
+    "schematic": {
+      "count": 94,
+      "pins": 374,
+      "matched": 374,
+      "nets": 68,
+      "errors": [],
+      "overlap": {
+        "checkedCount": 94,
+        "overlaps": [],
+        "uncheckedComponents": []
+      },
+      "warnings": [
+        {
+          "rule": "ATTRMATCHCODE",
+          "components": [
+            "C1",
+            "C3",
+            "C7",
+            "C9",
+            "C10",
+            "C11",
+            "C12",
+            "C21",
+            "C23",
+            "C27",
+            "C29",
+            "C30",
+            "C31",
+            "C32"
+          ]
+        }
+      ]
+    }
+  }
+}
