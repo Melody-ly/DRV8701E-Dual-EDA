@@ -1,0 +1,27 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "driver", "motor", "channels", "supply_v", "logic_v", "interface",
+    "continuous_a_each", "peak_a_each", "peak_a_total", "simultaneous",
+    "pulse_s", "period_s", "copper_only", "pwm_pin", "ph_pin", "sleep_pin"
+  ],
+  "properties": {
+    "driver": {"type": ["string", "null"]},
+    "motor": {"type": ["string", "null"], "description": "有刷直流用 brushed_dc"},
+    "channels": {"type": ["integer", "null"]},
+    "supply_v": {"type": ["number", "null"]},
+    "logic_v": {"type": ["number", "null"]},
+    "interface": {"type": ["string", "null"], "description": "方向加 PWM 用 PH+PWM"},
+    "continuous_a_each": {"type": ["number", "null"]},
+    "peak_a_each": {"type": ["number", "null"]},
+    "peak_a_total": {"type": ["number", "null"]},
+    "simultaneous": {"type": ["boolean", "null"]},
+    "pulse_s": {"type": ["number", "null"]},
+    "period_s": {"type": ["number", "null"]},
+    "copper_only": {"type": ["boolean", "null"]},
+    "pwm_pin": {"type": ["integer", "null"]},
+    "ph_pin": {"type": ["integer", "null"]},
+    "sleep_pin": {"type": ["integer", "null"]}
+  }
+}

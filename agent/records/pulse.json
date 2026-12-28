@@ -1,0 +1,18 @@
+{
+  "driver": "DRV8701E",
+  "motor": "brushed_dc",
+  "channels": 2,
+  "supply_v": 12,
+  "logic_v": 3.3,
+  "interface": "PH+PWM",
+  "continuous_a_each": 30,
+  "peak_a_each": 60,
+  "peak_a_total": 120,
+  "simultaneous": true,
+  "pulse_s": 3,
+  "period_s": 60,
+  "copper_only": true,
+  "pwm_pin": 14,
+  "ph_pin": 15,
+  "sleep_pin": 13
+}
