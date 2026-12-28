@@ -30,23 +30,23 @@ def plan():
         box('GND',2,36.78,41.75,43.25,63)
         # Shunt bars, phase output lands and source fingers. Keep each gate isolated.
         for l in [1,2]:
-            box('IS',l,20,30.3,42.55,35.05)
-            box('IS',l,44.55,30.3,59.5,35.05)
+            box('IS',l,20,30.3,42.55,34.58)
+            box('IS',l,44.7,30.3,59.5,34.58)
             box('IS',l,42,30.3,45,33.35)
             box('IS',l,36.9,34,42.55,37.65)
-            box('M1',l,60.95,33.6,78.75,52.4)
-            box('M1',l,44.75,37.6 if l==1 else 37.8,62.5,46.95 if l==1 else 48.1)
+            box('M1',l,61.12,33.6,78.75,52.4)
+            box('M1',l,44.75,37.6 if l==1 else 37.8,62.5,46.56 if l==1 else 48.1)
             box('M2',l,1.25,33.6,19.15,52.4)
-            box('M2',l,17,37.6 if l==1 else 37.8,36.1,46.95 if l==1 else 48.1)
+            box('M2',l,17,37.6 if l==1 else 37.8,36.1,46.56 if l==1 else 48.1)
         for i in range(1,9):
             x,y,_=local()['Q'+str(i)]
             s=('M1' if i<5 else 'M2') if y==51 else 'IS'
             d='VM' if y==51 else ('M1' if i<5 else 'M2')
             gate=('GH' if y==51 else 'GL')+('1' if i<5 else '2')
             box(s,1,x-2.55,y-5.2,x+1.12,y-2.22)
-            track('G'+str(i),1,.4,(x+1.906,y-3),(x+3.197,y-3))
-            track(gate,1,.3,(x+4.703,y-3),(x+4.703,y-2.02))
-            hole(gate,x+4.703,y-2.02,.3,.6)
+            track('G'+str(i),1,.4,(x+1.906,y-3),(x+2.927,y-3),(x+3.74,y-2.187))
+            track(gate,1,.3,(x+3.74,y-3.693),(x+4.8,y-3.693),(x+4.8,y-2.02))
+            hole(gate,x+4.8,y-2.02,.3,.6)
             # high-current copper stitching just outside solder mask openings
             array(s,x-2.12,y-5.49,4,2,1,1.02)
             array(d,x-2.15,y+4.27,5,2)
@@ -58,10 +58,10 @@ def plan():
             array('GND',x-1.5,63.48,4,1,1)
             array('VM',x-1.5,57.25,4,1,1)
         # Pick up potential from the shunt terminations on their inner edges.
-        track('GND',1,.38,(41.9,44.45),(42.703,45.253),(43.85,45.253))
-        track('IS',1,.38,(41.9,36.253),(43.85,36.253))
-        track('SN',1,.2,(43.85,43.747),(43.85,42.55))
-        track('SP',1,.2,(43.85,34.747),(43.85,34.57),(43.25,33.97))
+        track('GND',1,.38,(41.9,44.45),(42.703,45.253),(43.97,45.253))
+        track('IS',1,.38,(41.9,36.253),(43.97,36.253))
+        track('SN',1,.2,(43.97,43.747),(43.85,42.55))
+        track('SP',1,.2,(43.97,34.747),(43.97,34.69),(43.25,33.97))
         for n,x,y in [('SN',43.85,42.55),('SP',43.25,33.97),('SP',39.8,28.85),('SN',41.2,28.85)]:
             hole(n,x,y,.3,.6)
         track('SN',16,.2,(43.85,42.55),(43.85,31.7),(41.2,29.05),(41.2,28.85))
@@ -95,6 +95,9 @@ if __name__=='__main__':
     p=plan()
     print({k:len(v) for k,v in p.items()})
     (here/'power.json').write_text(json.dumps(p,indent=1)+'\n','utf8')
+
+
+
 
 
 
