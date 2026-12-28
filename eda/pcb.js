@@ -76,3 +76,47 @@ if(task==='check'){
  return {nets:(await pins()).mismatch,rats,d,lines:(await line.getAll()).length,vias:(await via.getAll()).length,fills:(await fill.getAll()).length,pours:(await pour.getAll()).length};
 }
 
+async function writeTracks(data,holes,slow){
+ for(let [n,x,y,d,D] of holes){
+   check(await via.create(n,mm(x),mm(y),mm(d),mm(D)),'via '+n);
+ }
+ let j=0;
+ for(const [n,l,x,y,u,v,w] of data){
+   check(await line.create(n,l,mm(x),mm(y),mm(u),mm(v),mm(w)),'line '+n);
+   if(slow&&++j%4===0)await wait(90);
+ }
+}
+if(task==='power'){
+ if((await line.getAll()).length||(await fill.getAll()).length||(await via.getAll()).length)throw Error('Power already present');
+ const layers=(await eda.pcb_Layer.getAllLayers()).filter(l=>l.type==='SIGNAL'&&l.layerStatus===1).map(l=>l.id);
+ for(const l of [1,2,15,16])if(!layers.includes(l))throw Error('Missing layer '+l);
+ await board();await wait(700);
+ const pick=(a,c)=>a.filter(p=>p[0].endsWith('_'+c));
+ for(const ch of ['A','B']){
+   let dx=ch==='A'?0:80;
+   await zoom(dx-3,dx+83,90,25);
+   for(const [n,l,x,y,u,v] of pick(cfg.fills,ch)){
+     check(await fill.create(l,rect(x,v,u-x,v-y),n,0,0,false),'fill '+n);await wait(95);
+   }
+   await zoom(dx+12,dx+66,61,24);
+   await writeTracks(pick(cfg.power,ch),pick(cfg.vias,ch),true);
+ }
+ await board();check(await pcb.save(),'save power');
+ return {layers,fills:(await fill.getAll()).length,vias:(await via.getAll()).length,lines:(await line.getAll()).length};
+}
+if(task==='route'){
+ if((await fill.getAll()).length!==84||(await via.getAll()).length!==450||(await pour.getAll()).length)throw Error('Expected power stage');
+ for(const ch of ['A','B']){
+   let dx=ch==='A'?0:80;
+   await zoom(dx+18,dx+62,33,3);
+   await writeTracks(cfg.signals.filter(p=>p[0].endsWith('_'+ch)),cfg.svias.filter(p=>p[0].endsWith('_'+ch)),true);
+ }
+ await board();check(await pcb.save(),'save route');
+ return {vias:(await via.getAll()).length,lines:(await line.getAll()).length};
+}
+if(task==='planes'){
+ if((await pour.getAll()).length)throw Error('Planes already present');
+ for(const [n,l,x,y,u,v] of cfg.planes)check(await pour.create(n,l,rect(x,v,u-x,v-y),'solid',false,n+' internal',10,6,false),'plane '+n);
+ const p=await pour.rebuildAllCopperRegions();check(await pcb.save(),'planes');
+ return {pours:(await pour.getAll()).length,rebuilt:p.length};
+}
