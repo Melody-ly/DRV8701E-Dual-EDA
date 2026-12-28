@@ -1,0 +1,68 @@
+{
+  "count": 94,
+  "pins": 374,
+  "matched": 374,
+  "nets": 68,
+  "errors": [],
+  "drc": [
+    {
+      "type": "warn",
+      "rule": "ATTRMATCHCODE",
+      "primitives": [
+        {
+          "name": "J1($1I3)"
+        },
+        {
+          "name": "C1($1I4)"
+        },
+        {
+          "name": "C3($1I6)"
+        },
+        {
+          "name": "C7($1I12)"
+        },
+        {
+          "name": "C9($1I41)"
+        },
+        {
+          "name": "C10($1I42)"
+        },
+        {
+          "name": "C11($1I43)"
+        },
+        {
+          "name": "C12($1I44)"
+        },
+        {
+          "name": "J11($1I50)"
+        },
+        {
+          "name": "C21($1I51)"
+        },
+        {
+          "name": "C23($1I53)"
+        },
+        {
+          "name": "C27($1I59)"
+        },
+        {
+          "name": "C29($1I88)"
+        },
+        {
+          "name": "C30($1I89)"
+        },
+        {
+          "name": "C31($1I90)"
+        },
+        {
+          "name": "C32($1I91)"
+        }
+      ]
+    }
+  ],
+  "overlap": {
+    "checkedCount": 94,
+    "overlaps": [],
+    "uncheckedComponents": []
+  }
+}
