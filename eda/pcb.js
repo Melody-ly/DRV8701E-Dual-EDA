@@ -120,3 +120,21 @@ if(task==='planes'){
  const p=await pour.rebuildAllCopperRegions();check(await pcb.save(),'planes');
  return {pours:(await pour.getAll()).length,rebuilt:p.length};
 }
+if(task==='art'){
+ if((await str.getAll()).length)throw Error('Silk already present');
+ await board();
+ for(const [x,y,text,size,rot] of cfg.silk){
+   check(await str.create(3,mm(x),mm(y),text,'default',mm(size),size>1.45?10:6,5,rot,false,0,false,false),text);
+   await wait(55);
+ }
+ check(await pcb.save(),'silk');
+ return {strings:(await str.getAll()).length};
+}
+if(task==='show'){
+ await board();await wait(2300);
+ await zoom(17,64,63,29);await wait(3500);
+ await zoom(27,55,31,12);await wait(3000);
+ await board();await wait(2500);
+ const t=await E.openPcb3DPreview(tab);check(t,'3d');
+ return await E.waitForDocumentReady(t);
+}
