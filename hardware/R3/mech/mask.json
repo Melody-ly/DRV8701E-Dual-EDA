@@ -1,0 +1,111 @@
+{
+  "units": "mm",
+  "vias": 613,
+  "scope": "Design level only. Checks matching mask flashes and computes nominal distances. Fabrication adjustments, tolerances and tenting quality are not modelled.",
+  "drills": {
+    "plated_including_vias": {
+      "count": 643,
+      "diameter_counts_mm": {
+        "0.3": 84,
+        "0.4": 529,
+        "1.0": 24,
+        "4.2": 4,
+        "5.3": 2
+      },
+      "maximum_position_or_diameter_delta_mm": 2e-06
+    },
+    "via_subset": {
+      "count": 613,
+      "diameter_counts_mm": {
+        "0.3": 84,
+        "0.4": 529
+      },
+      "maximum_position_or_diameter_delta_mm": 1.8e-06
+    },
+    "nonplated": {
+      "count": 4,
+      "diameter_counts_mm": {
+        "3.2": 4
+      },
+      "maximum_position_or_diameter_delta_mm": 1.2e-06
+    }
+  },
+  "top": {
+    "mask_opening_count": 352,
+    "maximum_center_delta_mm": 0.0,
+    "different_net_mask_web": [
+      0.0983,
+      "U2.23",
+      "U2.22"
+    ],
+    "opening_to_via_copper": [
+      0.1172,
+      "R40.2",
+      "GND",
+      74.75,
+      6.75
+    ],
+    "opening_to_via_drill": [
+      0.2672,
+      "R40.2",
+      "GND",
+      74.75,
+      6.75
+    ],
+    "lead_opening_diameter": {
+      "J2.1": 10.1,
+      "J3.1": 10.1,
+      "J4.1": 8.5,
+      "J5.1": 8.5,
+      "J14.1": 8.5,
+      "J15.1": 8.5
+    },
+    "lead_opening_to_via_drill": {
+      "J2.1": 0.3303,
+      "J3.1": 0.45,
+      "J4.1": 0.4237,
+      "J5.1": 0.4237,
+      "J14.1": 0.4237,
+      "J15.1": 0.4237
+    }
+  },
+  "bottom": {
+    "mask_opening_count": 34,
+    "maximum_center_delta_mm": 0.0,
+    "different_net_mask_web": [
+      0.9384,
+      "J11.3",
+      "J11.4"
+    ],
+    "opening_to_via_copper": [
+      0.1303,
+      "J2.1",
+      "VM",
+      38.07,
+      61.64
+    ],
+    "opening_to_via_drill": [
+      0.3303,
+      "J2.1",
+      "VM",
+      38.07,
+      61.64
+    ],
+    "lead_opening_diameter": {
+      "J2.1": 10.1,
+      "J3.1": 10.1,
+      "J4.1": 8.5,
+      "J5.1": 8.5,
+      "J14.1": 8.5,
+      "J15.1": 8.5
+    },
+    "lead_opening_to_via_drill": {
+      "J2.1": 0.3303,
+      "J3.1": 0.45,
+      "J4.1": 0.4237,
+      "J5.1": 0.4237,
+      "J14.1": 0.4237,
+      "J15.1": 0.4237
+    }
+  }
+}

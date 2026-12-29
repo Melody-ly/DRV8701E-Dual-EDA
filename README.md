@@ -8,8 +8,11 @@
 
 | PCB 版次 | 嘉立创 EDA 专业版导入文件 | 说明 |
 | --- | --- | --- |
+| R3 直焊版 · 88 × 67.5 mm | [下载 R3.epro2](https://raw.githubusercontent.com/Melody-ly/DRV8701E-Dual-EDA/main/hardware/R3/DRV8701E-Dual-R3.epro2) | [接线、原理图、BOM、导入和验证](hardware/R3/)。一对共用电源，另两对各接一台电机。待实板验证 |
 | R2 紧凑版 · 100 × 99 mm | [下载 R2.epro2](https://raw.githubusercontent.com/Melody-ly/DRV8701E-Dual-EDA/main/hardware/R2/DRV8701E-Dual-R2.epro2) | [布局、安装孔位与导入检查](hardware/R2/)。同工况冷态导通损耗估算增加约 12%，待实板验证 |
 | R1 参赛版 · 160 × 88 mm | [下载 R1.epro2](https://raw.githubusercontent.com/Melody-ly/DRV8701E-Dual-EDA/main/hardware/DRV8701E-Dual-R1.epro2) | 六孔安装。参赛录像和本页以下的重放步骤、检查结果对应 R1 |
+
+**R3 改用了共用电源和直焊线束。** 使用 R3 时，请按 [R3 独立接线表](hardware/R3/#接线)操作。下方为参赛录像中 R1 的资料和操作步骤。
 
 [原理图大图](docs/schematic.png)　·　[R1 PCB 大图](docs/pcb.png)　·　[BOM](BOM.csv)　·　[目标验收表](docs/acceptance.md)　·　[电气复核](docs/hardware.md)
 
