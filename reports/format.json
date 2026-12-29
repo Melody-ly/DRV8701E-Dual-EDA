@@ -1,4 +1,5 @@
 {
+  "cli": "JLCEDA Pro 4.1.148.7025a4ca",
   "files": {
     "panel/Panel1.epan2": {
       "ok": true,
@@ -98,19 +99,19 @@
   "sha256": {
     "DRV8701E-Dual-R1.eprj3": "15fa2c3a237865a6303a01808972d363d2c5f975390fe8f236dc04560dee2d26",
     "panel/Panel1.epan2": "ca82b4cfa8949411966fd898f8384f53952f0acb4337e31cdbee447e46735bb7",
-    "pcb/PCB1.epcb2": "0daf405df38e779c255b671e8a73d1421255834c7e6f78e749dc4ae06d206bad",
-    "sch/Schematic1/P1.esch2": "b7f76f6d9bc23dc5e94c8d93a2c49b89ab0b4188a426f7083be1bb559dc7552e",
+    "pcb/PCB1.epcb2": "b1b0f03ca7fc451731a862d718e35a6bb2f27c15f7e8d085c3fd72e8a6ccd29b",
+    "sch/Schematic1/P1.esch2": "16f14d0bde778013f6d3235699a78b5e3e5fd9e20ab776a96728ca209b374e66",
     "sch/Schematic1/Schematic1.ecfg": "a5bd1597c735a956274d8ac8583a7c8f6794e829444032e172d68c3e1e346803"
   },
-  "copyEdits": {
-    "documentHeaders": 90,
-    "defaultCanvas": 2,
-    "publicLibraryLinks": 85,
-    "preferenceConfig": 1,
-    "display": 4,
-    "removedOrphanPourCache": 8,
-    "sheetSizeA2": 2,
-    "explicitSheetBorder": 1,
-    "strikeout": 38
+  "changesSince2219513": {
+    "pcb/PCB1.epcb2": {
+      "Inner10.inactiveColor": 1,
+      "PRIMITIVE.color": 1,
+      "PRIMITIVE.transparency": 28,
+      "PRIMITIVE.viewMode": 36
+    },
+    "sch/Schematic1/P1.esch2": {
+      "RECT.empty_text": 12
+    }
   }
 }
