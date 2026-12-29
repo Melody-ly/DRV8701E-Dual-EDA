@@ -1,0 +1,304 @@
+{
+  "scope": "Nominal 2D component bodies from R1 layer 48 and axis-aligned pad envelopes moved to compact placements. Radius 3.5 mm fastener envelopes. Fixed surface fills, tracks and vias only when provided. Excludes tolerances, user wiring, hardware model, solder, silkscreen, dynamic pours and thermal constraints. Not a fit guarantee.",
+  "board_mm": [
+    100,
+    99
+  ],
+  "components": 94,
+  "pads": 390,
+  "body_to_edge": [
+    3.25,
+    "J13"
+  ],
+  "pad_to_edge": [
+    2.2504,
+    "J2",
+    "pad1"
+  ],
+  "minimum_body_gap": [
+    0.841,
+    "Q11 body",
+    "R22 body"
+  ],
+  "minimum_envelope_gap": [
+    0.7886,
+    "R1 pad1",
+    "R10 pad1"
+  ],
+  "nominal_rectangular_intersections": [],
+  "mounts": [
+    {
+      "x": 25,
+      "y": 4,
+      "head_radius": 3.5,
+      "head_to_nearest": [
+        2.2009,
+        "J4",
+        "pad5"
+      ],
+      "head_to_edge": 0.5,
+      "head_to_surface_fill": [
+        0.9,
+        "M1_A",
+        1
+      ],
+      "head_to_via": [
+        19.0229,
+        "VIO_A"
+      ],
+      "head_to_surface_track": [
+        15.703,
+        "PWM_A",
+        2
+      ]
+    },
+    {
+      "x": 25,
+      "y": 95,
+      "head_radius": 3.5,
+      "head_to_nearest": [
+        2.521,
+        "D1",
+        "body"
+      ],
+      "head_to_edge": 0.5,
+      "head_to_surface_fill": [
+        0.35,
+        "GND_A",
+        1
+      ],
+      "head_to_via": [
+        17.1969,
+        "GND_A"
+      ],
+      "head_to_surface_track": [
+        31.5756,
+        "GH2_A",
+        1
+      ]
+    },
+    {
+      "x": 75,
+      "y": 4,
+      "head_radius": 3.5,
+      "head_to_nearest": [
+        2.2008,
+        "J14",
+        "pad5"
+      ],
+      "head_to_edge": 0.5,
+      "head_to_surface_fill": [
+        0.9,
+        "M1_B",
+        1
+      ],
+      "head_to_via": [
+        19.0229,
+        "VIO_B"
+      ],
+      "head_to_surface_track": [
+        15.703,
+        "PWM_B",
+        2
+      ]
+    },
+    {
+      "x": 75,
+      "y": 95,
+      "head_radius": 3.5,
+      "head_to_nearest": [
+        2.521,
+        "D2",
+        "body"
+      ],
+      "head_to_edge": 0.5,
+      "head_to_surface_fill": [
+        0.35,
+        "GND_B",
+        1
+      ],
+      "head_to_via": [
+        17.1969,
+        "GND_B"
+      ],
+      "head_to_surface_track": [
+        31.5756,
+        "GH2_B",
+        1
+      ]
+    }
+  ],
+  "detail": {
+    "C10": {
+      "wh_mm": [
+        1.6,
+        3.2
+      ],
+      "body_nearest": [
+        2.8,
+        "C10 body",
+        "C12 body"
+      ],
+      "nearest_any": [
+        2.7371,
+        "C10 pad2",
+        "C12 body"
+      ],
+      "edge": 25.265
+    },
+    "C11": {
+      "wh_mm": [
+        10.0,
+        10.0
+      ],
+      "body_nearest": [
+        2.2098,
+        "C11 body",
+        "Q5 body"
+      ],
+      "nearest_any": [
+        1.6983,
+        "C11 body",
+        "Q5 pad5"
+      ],
+      "edge": 5.0
+    },
+    "C12": {
+      "wh_mm": [
+        10.0,
+        10.0
+      ],
+      "body_nearest": [
+        2.2098,
+        "C12 body",
+        "Q2 body"
+      ],
+      "nearest_any": [
+        1.6983,
+        "C12 body",
+        "Q2 pad7"
+      ],
+      "edge": 21.8003
+    },
+    "C9": {
+      "wh_mm": [
+        1.6,
+        3.2
+      ],
+      "body_nearest": [
+        2.8,
+        "C9 body",
+        "C11 body"
+      ],
+      "nearest_any": [
+        2.737,
+        "C9 pad2",
+        "C11 body"
+      ],
+      "edge": 17.7368
+    },
+    "D1": {
+      "wh_mm": [
+        6.9,
+        5.9
+      ],
+      "body_nearest": [
+        3.6999,
+        "D1 body",
+        "J2 body"
+      ],
+      "nearest_any": [
+        1.1137,
+        "D1 pad2",
+        "J3 pad3"
+      ],
+      "edge": 10.021
+    },
+    "J1": {
+      "wh_mm": [
+        20.32,
+        2.5
+      ],
+      "body_nearest": [
+        3.1,
+        "J1 body",
+        "R14 body"
+      ],
+      "nearest_any": [
+        2.5512,
+        "J1 body",
+        "J4 pad1"
+      ],
+      "edge": 14.84
+    },
+    "J2": {
+      "wh_mm": [
+        14.6,
+        14.8
+      ],
+      "body_nearest": [
+        2.9003,
+        "J2 body",
+        "C11 body"
+      ],
+      "nearest_any": [
+        1.1137,
+        "J2 pad4",
+        "D1 pad1"
+      ],
+      "edge": 2.2504
+    },
+    "J3": {
+      "wh_mm": [
+        14.6,
+        14.8
+      ],
+      "body_nearest": [
+        2.9003,
+        "J3 body",
+        "C12 body"
+      ],
+      "nearest_any": [
+        1.1137,
+        "J3 pad3",
+        "D1 pad2"
+      ],
+      "edge": 3.0489
+    },
+    "J4": {
+      "wh_mm": [
+        14.6,
+        14.8
+      ],
+      "body_nearest": [
+        3.6,
+        "J4 body",
+        "J1 body"
+      ],
+      "nearest_any": [
+        2.5512,
+        "J4 pad1",
+        "J1 body"
+      ],
+      "edge": 2.5501
+    },
+    "J5": {
+      "wh_mm": [
+        14.6,
+        14.8
+      ],
+      "body_nearest": [
+        3.6,
+        "J5 body",
+        "J1 body"
+      ],
+      "nearest_any": [
+        2.5512,
+        "J5 pad2",
+        "J1 body"
+      ],
+      "edge": 2.5501
+    }
+  },
+  "pad_coordinates": "compact readback"
+}

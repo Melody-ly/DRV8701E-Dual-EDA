@@ -6,7 +6,12 @@
 
 给智能车的左右两台 12 V 有刷电机各配一组独立全桥，用 3.3 V 方向信号和 PWM 调速。项目把中文工况转换为可以逐项核对的参数，在调用官方 CLI 绘图前检查电流口径、芯片脚号和双路网表。
 
-[下载专业版导入文件 .epro2](https://raw.githubusercontent.com/Melody-ly/DRV8701E-Dual-EDA/main/hardware/DRV8701E-Dual-R1.epro2)　·　[原理图大图](docs/schematic.png)　·　[PCB 大图](docs/pcb.png)　·　[BOM](BOM.csv)　·　[目标验收表](docs/acceptance.md)　·　[电气复核](docs/hardware.md)
+| PCB 版次 | 嘉立创 EDA 专业版导入文件 | 说明 |
+| --- | --- | --- |
+| R2 紧凑版 · 100 × 99 mm | [下载 R2.epro2](https://raw.githubusercontent.com/Melody-ly/DRV8701E-Dual-EDA/main/hardware/R2/DRV8701E-Dual-R2.epro2) | [布局、安装孔位与导入检查](hardware/R2/)。同工况冷态导通损耗估算增加约 12%，待实板验证 |
+| R1 参赛版 · 160 × 88 mm | [下载 R1.epro2](https://raw.githubusercontent.com/Melody-ly/DRV8701E-Dual-EDA/main/hardware/DRV8701E-Dual-R1.epro2) | 六孔安装。参赛录像和本页以下的重放步骤、检查结果对应 R1 |
+
+[原理图大图](docs/schematic.png)　·　[R1 PCB 大图](docs/pcb.png)　·　[BOM](BOM.csv)　·　[目标验收表](docs/acceptance.md)　·　[电气复核](docs/hardware.md)
 
 ![嘉立创 EDA 专业版实录中的整板三维预览，两路功率级在上，控制接口在下](docs/board-3d.png)
 
