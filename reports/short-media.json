@@ -1,0 +1,63 @@
+{
+  "cut": "DRV8701E short, male narration",
+  "topic": "#嘉立创EDA AI生态热身赛",
+  "probe": {
+    "programs": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "width": 1920,
+        "height": 1080,
+        "avg_frame_rate": "30/1",
+        "duration": "155.200000",
+        "nb_frames": "4656"
+      },
+      {
+        "codec_name": "aac",
+        "sample_rate": "48000",
+        "channels": 2,
+        "avg_frame_rate": "0/0",
+        "duration": "155.200000",
+        "nb_frames": "7276"
+      }
+    ],
+    "format": {
+      "duration": "155.222000",
+      "tags": {
+        "comment": "#嘉立创EDA AI生态热身赛  实操录屏 · 合成中文男声 · 原创配乐"
+      }
+    }
+  },
+  "full_decode": "passed",
+  "loudness_lufs": -15.7,
+  "true_peak_dbtp": -1.8,
+  "checked_voice_cues": 33,
+  "minimum_voice_correlation": 0.98631,
+  "files": [
+    {
+      "name": "DRV8701E-男声精剪.mp4",
+      "size": 25992489,
+      "sha256": "0720de0fe1c6caa50f53fd98ed465bc72e729cc10bdd2d979383ee3b063d2bcf"
+    },
+    {
+      "name": "DRV8701E-男声精剪.srt",
+      "size": 3097,
+      "sha256": "3bad7d7a41a30f70165d36bfbcc16265b91825f84abdb3e2872dbb488e935bba"
+    },
+    {
+      "name": "封面.jpg",
+      "size": 470057,
+      "sha256": "0dbd3258a58eb2ded7b0ded7935ba559c6acc152c6231a644bb81330498f32e6"
+    },
+    {
+      "name": "视频标题.txt",
+      "size": 84,
+      "sha256": "e4c7e8f37dc60ff11cc6c3e52e853d430451588a4076a636d97ba2d6de964d30"
+    },
+    {
+      "name": "发布简介.txt",
+      "size": 1728,
+      "sha256": "dc72f376553240f4f20ec086f0320eea8145f7ffbf432683c9d85de98c9d80d2"
+    }
+  ]
+}

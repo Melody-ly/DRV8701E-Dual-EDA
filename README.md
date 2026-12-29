@@ -28,7 +28,7 @@
 
 ## 运行三个案例
 
-安装 Python 3.10 或更新版本。下载仓库 ZIP 或执行以下命令。重放保存的模型输出只需 Python 标准库，离线检查不会打开或修改 EDA 工程。
+安装 Python 3.10 或更新版本。安装 Git 后可直接执行下面的命令。也可以下载仓库 ZIP，解压后进入包含本文件的目录，从第三行开始执行。重放保存的模型输出只需 Python 标准库，离线检查不会打开或修改 EDA 工程。
 
 ```powershell
 git clone https://github.com/Melody-ly/DRV8701E-Dual-EDA.git
@@ -48,7 +48,7 @@ python verify_release.py
 | `python agent/check.py pulse` | 峰值延长到 3000 ms | REVIEW，退出 3。单路有效值 32.17 A，分流器发热 10.80 J，暂停沿用旧设计 |
 | `python agent/check.py pin` | 把 PWM 指定到第 13 脚 | BLOCK，退出 2。指出 13 脚为 nSLEEP，PWM 应接 14 脚 EN，阻止写入 |
 
-`verify` 在三例都符合预期时返回 0。四组额外回归覆盖缺项、异常值、驱动引脚和桥臂连线。可通过 `python eda/replay.py --dry-run --request agent/records/pulse.json` 验证绘图入口同样会停在 REVIEW。
+`verify` 在三例都符合预期时返回 0。四组额外回归覆盖缺项、异常值、驱动引脚和桥臂连线。可通过 `python eda/replay.py --dry-run --request agent/records/pulse.json` 验证绘图入口同样会停在 REVIEW。2026 年 12 月 29 日从公开仓库重新下载并完成两轮离线复验，见[九条命令的实测输出与预期结果](reports/offline-recheck.md)。
 
 ## 使用模型和官方 CLI
 
@@ -82,13 +82,24 @@ python eda/inspect_board.py --project hardware/DRV8701E-Dual-R1/DRV8701E-Dual-R1
 
 两颗 DRV8701E 各控制一套全桥，每个开关位置并联两只 CSD18540Q5B，逐管设置栅阻。分流器 1 mΩ，单独引出差分采样。评估基线只计 PCB 铜箔和过孔，没有加入铜排。每路使用 M5 接线端子封装，实物型号与额定值还需确认。
 
-- 在 20 ℃、35 µm 铜厚、0.25 mm 网格的简化模型下，A 路 60 A 正反向导通损耗约 25.18 / 23.88 W。影片采用 0.4 mm 网格，结果约 25.6 / 24.3 W。计算不含完整开关损耗、自动铺铜和端子接触电阻。
+- 在 20 ℃、35 µm 铜厚、0.25 mm 网格的简化模型下，A 路 60 A 正反向导通损耗约 25.18 / 23.88 W。4 分 33 秒完整版采用 0.4 mm 网格，结果约 25.6 / 24.3 W。计算不含完整开关损耗、自动铺铜和端子接触电阻。
 - 典型限流斩波点约 62.36 A，器件容差可能使其低于 60 A。两只 470 µF 电解的纹波能力、分流器焊盘及端子温升均需验证。未集成支路熔断、反接或独立超温切断。
 - 设计参考、损耗模型和分阶段测试见[硬件说明](docs/hardware.md)。装配前逐项核实 J1、J11 与 14 只电容的库属性警告。
 
 ## 演示与开源
 
-演示片约 4 分 33 秒。包括专窗实录、首轮检查与修改、真实布线和 3D 预览，使用合成中文旁白。视频由作者另行上传。[章节和验收依据](docs/acceptance.md)　·　[原片时间码](reports/shot-map.csv)　·　[媒体校验值](reports/media-checksums.json)　·　[活动主页](https://oshwhub.com/activities/ai-hardware-tool-ecosystem)
+**参赛精剪版约 2 分 35 秒**，由作者另行上传。片中用智能车双路驱动需求演示如何在画板前识别峰值时长变化和 PWM 引脚错误，随后展示专业版实际绘图、排查飞线、检查结果、三维预览与复现命令。中文男声为合成旁白，实际录屏经过剪辑和画面变速，语音片段保持原速。
+
+| 精剪版位置 | 核对内容 |
+| --- | --- |
+| 00:00 | 目标用户、两台电机独立控制、整板峰值分配与中文输入 |
+| 00:26 | 延长脉冲触发 REVIEW，错误脚号触发 BLOCK，复核三例 |
+| 00:51 | 通过官方 CLI 放置器件、接线并修复原理图引脚网络 |
+| 01:26 | 同步 PCB、调整布局、排查 10 条飞线、重新铺铜和布线 |
+| 02:11 | PCB 检查通过、三维预览、待打样验证的项目 |
+| 02:24 | GitHub 仓库、Python 版本和复现命令 |
+
+[目标验收与完整时间索引](docs/acceptance.md)　·　[精剪版画面字幕](reports/short.srt)　·　[发布简介](docs/video-description.txt)　·　[精剪版校验记录](reports/short-media.json)　·　[活动主页](https://oshwhub.com/activities/ai-hardware-tool-ecosystem)
 
 本仓库原创程序、设计文件与文档使用 [MIT 许可证](LICENSE)。第三方器件库、符号、封装、模型、商标与引用资料的权利归原权利人，遵循各自许可。
 
