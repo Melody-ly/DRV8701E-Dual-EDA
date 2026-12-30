@@ -1,0 +1,1137 @@
+{
+  "parts": [
+    {
+      "ref": "U1",
+      "code": "C90964",
+      "value": "DRV8701E",
+      "ch": "A",
+      "role": "driver",
+      "nets": {
+        "1": "VM",
+        "2": "VCP_A",
+        "3": "CPH_A",
+        "4": "CPL_A",
+        "5": "GND",
+        "6": "VREF_A",
+        "7": "AVDD_A",
+        "8": "DVDD_A",
+        "9": "FAULT_A",
+        "10": "SNS_A",
+        "11": "SO_A",
+        "12": "IDRIVE_A",
+        "13": "SLEEP_A",
+        "14": "PWM_A",
+        "15": "PH_A",
+        "16": "GND",
+        "17": "GH1_A",
+        "18": "M1_A",
+        "19": "GL1_A",
+        "20": "SN_A",
+        "21": "SP_A",
+        "22": "GL2_A",
+        "23": "M2_A",
+        "24": "GH2_A",
+        "25": "GND"
+      }
+    },
+    {
+      "ref": "J1",
+      "code": "C124381",
+      "value": "CTRL 3V3",
+      "ch": "A",
+      "role": "control",
+      "nets": {
+        "1": "GND",
+        "2": "VIO_A",
+        "3": "PH_A",
+        "4": "PWM_A",
+        "5": "SLEEP_A",
+        "6": "FAULT_A",
+        "7": "SNS_A",
+        "8": "ADC_A"
+      }
+    },
+    {
+      "ref": "J2",
+      "code": "C3820125",
+      "value": "1986242-2",
+      "ch": "A",
+      "role": "terminal",
+      "nets": {
+        "1": "VM",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "J4",
+      "code": "C475108",
+      "value": "KF135T-10.16-2P",
+      "ch": "A",
+      "role": "terminal",
+      "nets": {
+        "1": "M2_A",
+        "2": "M1_A"
+      }
+    },
+    {
+      "ref": "D1",
+      "code": "C3007583",
+      "value": "SMDJ16A",
+      "ch": "A",
+      "role": "tvs",
+      "nets": {
+        "1": "VM",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "R1",
+      "code": "C844088",
+      "value": "1mR 9W",
+      "ch": "A",
+      "role": "shunt",
+      "nets": {
+        "1": "IS_A",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "Q1",
+      "code": "C86513",
+      "value": "CSD18540Q5B",
+      "ch": "A",
+      "role": "GH1",
+      "nets": {
+        "1": "M1_A",
+        "2": "M1_A",
+        "3": "M1_A",
+        "4": "G1_A",
+        "5": "VM",
+        "6": "VM",
+        "7": "VM",
+        "8": "VM"
+      }
+    },
+    {
+      "ref": "R2",
+      "code": "C22939",
+      "value": "2R2",
+      "ch": "A",
+      "role": "gate",
+      "nets": {
+        "1": "GH1_A",
+        "2": "G1_A"
+      }
+    },
+    {
+      "ref": "Q2",
+      "code": "C86513",
+      "value": "CSD18540Q5B",
+      "ch": "A",
+      "role": "GH1",
+      "nets": {
+        "1": "M1_A",
+        "2": "M1_A",
+        "3": "M1_A",
+        "4": "G2_A",
+        "5": "VM",
+        "6": "VM",
+        "7": "VM",
+        "8": "VM"
+      }
+    },
+    {
+      "ref": "R3",
+      "code": "C22939",
+      "value": "2R2",
+      "ch": "A",
+      "role": "gate",
+      "nets": {
+        "1": "GH1_A",
+        "2": "G2_A"
+      }
+    },
+    {
+      "ref": "Q3",
+      "code": "C86513",
+      "value": "CSD18540Q5B",
+      "ch": "A",
+      "role": "GL1",
+      "nets": {
+        "1": "IS_A",
+        "2": "IS_A",
+        "3": "IS_A",
+        "4": "G3_A",
+        "5": "M1_A",
+        "6": "M1_A",
+        "7": "M1_A",
+        "8": "M1_A"
+      }
+    },
+    {
+      "ref": "R4",
+      "code": "C22939",
+      "value": "2R2",
+      "ch": "A",
+      "role": "gate",
+      "nets": {
+        "1": "GL1_A",
+        "2": "G3_A"
+      }
+    },
+    {
+      "ref": "Q4",
+      "code": "C86513",
+      "value": "CSD18540Q5B",
+      "ch": "A",
+      "role": "GL1",
+      "nets": {
+        "1": "IS_A",
+        "2": "IS_A",
+        "3": "IS_A",
+        "4": "G4_A",
+        "5": "M1_A",
+        "6": "M1_A",
+        "7": "M1_A",
+        "8": "M1_A"
+      }
+    },
+    {
+      "ref": "R5",
+      "code": "C22939",
+      "value": "2R2",
+      "ch": "A",
+      "role": "gate",
+      "nets": {
+        "1": "GL1_A",
+        "2": "G4_A"
+      }
+    },
+    {
+      "ref": "Q5",
+      "code": "C86513",
+      "value": "CSD18540Q5B",
+      "ch": "A",
+      "role": "GH2",
+      "nets": {
+        "1": "M2_A",
+        "2": "M2_A",
+        "3": "M2_A",
+        "4": "G5_A",
+        "5": "VM",
+        "6": "VM",
+        "7": "VM",
+        "8": "VM"
+      }
+    },
+    {
+      "ref": "R6",
+      "code": "C22939",
+      "value": "2R2",
+      "ch": "A",
+      "role": "gate",
+      "nets": {
+        "1": "GH2_A",
+        "2": "G5_A"
+      }
+    },
+    {
+      "ref": "Q6",
+      "code": "C86513",
+      "value": "CSD18540Q5B",
+      "ch": "A",
+      "role": "GH2",
+      "nets": {
+        "1": "M2_A",
+        "2": "M2_A",
+        "3": "M2_A",
+        "4": "G6_A",
+        "5": "VM",
+        "6": "VM",
+        "7": "VM",
+        "8": "VM"
+      }
+    },
+    {
+      "ref": "R7",
+      "code": "C22939",
+      "value": "2R2",
+      "ch": "A",
+      "role": "gate",
+      "nets": {
+        "1": "GH2_A",
+        "2": "G6_A"
+      }
+    },
+    {
+      "ref": "Q7",
+      "code": "C86513",
+      "value": "CSD18540Q5B",
+      "ch": "A",
+      "role": "GL2",
+      "nets": {
+        "1": "IS_A",
+        "2": "IS_A",
+        "3": "IS_A",
+        "4": "G7_A",
+        "5": "M2_A",
+        "6": "M2_A",
+        "7": "M2_A",
+        "8": "M2_A"
+      }
+    },
+    {
+      "ref": "R8",
+      "code": "C22939",
+      "value": "2R2",
+      "ch": "A",
+      "role": "gate",
+      "nets": {
+        "1": "GL2_A",
+        "2": "G7_A"
+      }
+    },
+    {
+      "ref": "Q8",
+      "code": "C86513",
+      "value": "CSD18540Q5B",
+      "ch": "A",
+      "role": "GL2",
+      "nets": {
+        "1": "IS_A",
+        "2": "IS_A",
+        "3": "IS_A",
+        "4": "G8_A",
+        "5": "M2_A",
+        "6": "M2_A",
+        "7": "M2_A",
+        "8": "M2_A"
+      }
+    },
+    {
+      "ref": "R9",
+      "code": "C22939",
+      "value": "2R2",
+      "ch": "A",
+      "role": "gate",
+      "nets": {
+        "1": "GL2_A",
+        "2": "G8_A"
+      }
+    },
+    {
+      "ref": "R10",
+      "code": "C21189",
+      "value": "0R",
+      "ch": "A",
+      "role": "kelvin+",
+      "nets": {
+        "1": "IS_A",
+        "2": "SP_A"
+      }
+    },
+    {
+      "ref": "R11",
+      "code": "C21189",
+      "value": "0R",
+      "ch": "A",
+      "role": "kelvin-",
+      "nets": {
+        "1": "GND",
+        "2": "SN_A"
+      }
+    },
+    {
+      "ref": "R12",
+      "code": "C22967",
+      "value": "27k",
+      "ch": "A",
+      "role": "ref-hi",
+      "nets": {
+        "1": "AVDD_A",
+        "2": "VREF_A"
+      }
+    },
+    {
+      "ref": "R13",
+      "code": "C25804",
+      "value": "10k",
+      "ch": "A",
+      "role": "ref-lo",
+      "nets": {
+        "1": "VREF_A",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "R14",
+      "code": "C23231",
+      "value": "68k",
+      "ch": "A",
+      "role": "idrive",
+      "nets": {
+        "1": "AVDD_A",
+        "2": "IDRIVE_A"
+      }
+    },
+    {
+      "ref": "R15",
+      "code": "C25804",
+      "value": "10k",
+      "ch": "A",
+      "role": "fault-pu",
+      "nets": {
+        "1": "VIO_A",
+        "2": "FAULT_A"
+      }
+    },
+    {
+      "ref": "R16",
+      "code": "C25804",
+      "value": "10k",
+      "ch": "A",
+      "role": "sns-pu",
+      "nets": {
+        "1": "VIO_A",
+        "2": "SNS_A"
+      }
+    },
+    {
+      "ref": "R17",
+      "code": "C25804",
+      "value": "10k",
+      "ch": "A",
+      "role": "sleep-pd",
+      "nets": {
+        "1": "SLEEP_A",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "R18",
+      "code": "C25804",
+      "value": "10k",
+      "ch": "A",
+      "role": "en-pd",
+      "nets": {
+        "1": "PWM_A",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "R19",
+      "code": "C25804",
+      "value": "10k",
+      "ch": "A",
+      "role": "so-scale",
+      "nets": {
+        "1": "SO_A",
+        "2": "ADC_A"
+      }
+    },
+    {
+      "ref": "R20",
+      "code": "C25804",
+      "value": "10k",
+      "ch": "A",
+      "role": "adc-lo",
+      "nets": {
+        "1": "ADC_A",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "C1",
+      "code": "C14663",
+      "value": "100n",
+      "ch": "A",
+      "role": "vm-bypass",
+      "nets": {
+        "1": "VM",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "C2",
+      "code": "C15849",
+      "value": "1u",
+      "ch": "A",
+      "role": "cp-store",
+      "nets": {
+        "1": "VCP_A",
+        "2": "VM"
+      }
+    },
+    {
+      "ref": "C3",
+      "code": "C14663",
+      "value": "100n",
+      "ch": "A",
+      "role": "cp-fly",
+      "nets": {
+        "1": "CPH_A",
+        "2": "CPL_A"
+      }
+    },
+    {
+      "ref": "C4",
+      "code": "C15849",
+      "value": "1u",
+      "ch": "A",
+      "role": "analog",
+      "nets": {
+        "1": "AVDD_A",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "C5",
+      "code": "C15849",
+      "value": "1u",
+      "ch": "A",
+      "role": "digital",
+      "nets": {
+        "1": "DVDD_A",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "C6",
+      "code": "C1588",
+      "value": "1n",
+      "ch": "A",
+      "role": "sense",
+      "nets": {
+        "1": "SP_A",
+        "2": "SN_A"
+      }
+    },
+    {
+      "ref": "C7",
+      "code": "C14663",
+      "value": "100n",
+      "ch": "A",
+      "role": "ref",
+      "nets": {
+        "1": "VREF_A",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "C8",
+      "code": "C1588",
+      "value": "1n",
+      "ch": "A",
+      "role": "adc",
+      "nets": {
+        "1": "ADC_A",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "C9",
+      "code": "C13585",
+      "value": "10u 50V",
+      "ch": "A",
+      "role": "bridge1",
+      "nets": {
+        "1": "VM",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "C10",
+      "code": "C13585",
+      "value": "10u 50V",
+      "ch": "A",
+      "role": "bridge2",
+      "nets": {
+        "1": "VM",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "C11",
+      "code": "C46867056",
+      "value": "470u 35V",
+      "ch": "A",
+      "role": "bulk1",
+      "nets": {
+        "1": "VM",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "C12",
+      "code": "C46867056",
+      "value": "470u 35V",
+      "ch": "A",
+      "role": "bulk2",
+      "nets": {
+        "1": "VM",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "U2",
+      "code": "C90964",
+      "value": "DRV8701E",
+      "ch": "B",
+      "role": "driver",
+      "nets": {
+        "1": "VM",
+        "2": "VCP_B",
+        "3": "CPH_B",
+        "4": "CPL_B",
+        "5": "GND",
+        "6": "VREF_B",
+        "7": "AVDD_B",
+        "8": "DVDD_B",
+        "9": "FAULT_B",
+        "10": "SNS_B",
+        "11": "SO_B",
+        "12": "IDRIVE_B",
+        "13": "SLEEP_B",
+        "14": "PWM_B",
+        "15": "PH_B",
+        "16": "GND",
+        "17": "GH1_B",
+        "18": "M1_B",
+        "19": "GL1_B",
+        "20": "SN_B",
+        "21": "SP_B",
+        "22": "GL2_B",
+        "23": "M2_B",
+        "24": "GH2_B",
+        "25": "GND"
+      }
+    },
+    {
+      "ref": "J11",
+      "code": "C124381",
+      "value": "CTRL 3V3",
+      "ch": "B",
+      "role": "control",
+      "nets": {
+        "1": "GND",
+        "2": "VIO_B",
+        "3": "PH_B",
+        "4": "PWM_B",
+        "5": "SLEEP_B",
+        "6": "FAULT_B",
+        "7": "SNS_B",
+        "8": "ADC_B"
+      }
+    },
+    {
+      "ref": "J14",
+      "code": "C475108",
+      "value": "KF135T-10.16-2P",
+      "ch": "B",
+      "role": "terminal",
+      "nets": {
+        "1": "M2_B",
+        "2": "M1_B"
+      }
+    },
+    {
+      "ref": "D2",
+      "code": "C3007583",
+      "value": "SMDJ16A",
+      "ch": "B",
+      "role": "tvs",
+      "nets": {
+        "1": "VM",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "R21",
+      "code": "C844088",
+      "value": "1mR 9W",
+      "ch": "B",
+      "role": "shunt",
+      "nets": {
+        "1": "IS_B",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "Q11",
+      "code": "C86513",
+      "value": "CSD18540Q5B",
+      "ch": "B",
+      "role": "GH1",
+      "nets": {
+        "1": "M1_B",
+        "2": "M1_B",
+        "3": "M1_B",
+        "4": "G1_B",
+        "5": "VM",
+        "6": "VM",
+        "7": "VM",
+        "8": "VM"
+      }
+    },
+    {
+      "ref": "R22",
+      "code": "C22939",
+      "value": "2R2",
+      "ch": "B",
+      "role": "gate",
+      "nets": {
+        "1": "GH1_B",
+        "2": "G1_B"
+      }
+    },
+    {
+      "ref": "Q12",
+      "code": "C86513",
+      "value": "CSD18540Q5B",
+      "ch": "B",
+      "role": "GH1",
+      "nets": {
+        "1": "M1_B",
+        "2": "M1_B",
+        "3": "M1_B",
+        "4": "G2_B",
+        "5": "VM",
+        "6": "VM",
+        "7": "VM",
+        "8": "VM"
+      }
+    },
+    {
+      "ref": "R23",
+      "code": "C22939",
+      "value": "2R2",
+      "ch": "B",
+      "role": "gate",
+      "nets": {
+        "1": "GH1_B",
+        "2": "G2_B"
+      }
+    },
+    {
+      "ref": "Q13",
+      "code": "C86513",
+      "value": "CSD18540Q5B",
+      "ch": "B",
+      "role": "GL1",
+      "nets": {
+        "1": "IS_B",
+        "2": "IS_B",
+        "3": "IS_B",
+        "4": "G3_B",
+        "5": "M1_B",
+        "6": "M1_B",
+        "7": "M1_B",
+        "8": "M1_B"
+      }
+    },
+    {
+      "ref": "R24",
+      "code": "C22939",
+      "value": "2R2",
+      "ch": "B",
+      "role": "gate",
+      "nets": {
+        "1": "GL1_B",
+        "2": "G3_B"
+      }
+    },
+    {
+      "ref": "Q14",
+      "code": "C86513",
+      "value": "CSD18540Q5B",
+      "ch": "B",
+      "role": "GL1",
+      "nets": {
+        "1": "IS_B",
+        "2": "IS_B",
+        "3": "IS_B",
+        "4": "G4_B",
+        "5": "M1_B",
+        "6": "M1_B",
+        "7": "M1_B",
+        "8": "M1_B"
+      }
+    },
+    {
+      "ref": "R25",
+      "code": "C22939",
+      "value": "2R2",
+      "ch": "B",
+      "role": "gate",
+      "nets": {
+        "1": "GL1_B",
+        "2": "G4_B"
+      }
+    },
+    {
+      "ref": "Q15",
+      "code": "C86513",
+      "value": "CSD18540Q5B",
+      "ch": "B",
+      "role": "GH2",
+      "nets": {
+        "1": "M2_B",
+        "2": "M2_B",
+        "3": "M2_B",
+        "4": "G5_B",
+        "5": "VM",
+        "6": "VM",
+        "7": "VM",
+        "8": "VM"
+      }
+    },
+    {
+      "ref": "R26",
+      "code": "C22939",
+      "value": "2R2",
+      "ch": "B",
+      "role": "gate",
+      "nets": {
+        "1": "GH2_B",
+        "2": "G5_B"
+      }
+    },
+    {
+      "ref": "Q16",
+      "code": "C86513",
+      "value": "CSD18540Q5B",
+      "ch": "B",
+      "role": "GH2",
+      "nets": {
+        "1": "M2_B",
+        "2": "M2_B",
+        "3": "M2_B",
+        "4": "G6_B",
+        "5": "VM",
+        "6": "VM",
+        "7": "VM",
+        "8": "VM"
+      }
+    },
+    {
+      "ref": "R27",
+      "code": "C22939",
+      "value": "2R2",
+      "ch": "B",
+      "role": "gate",
+      "nets": {
+        "1": "GH2_B",
+        "2": "G6_B"
+      }
+    },
+    {
+      "ref": "Q17",
+      "code": "C86513",
+      "value": "CSD18540Q5B",
+      "ch": "B",
+      "role": "GL2",
+      "nets": {
+        "1": "IS_B",
+        "2": "IS_B",
+        "3": "IS_B",
+        "4": "G7_B",
+        "5": "M2_B",
+        "6": "M2_B",
+        "7": "M2_B",
+        "8": "M2_B"
+      }
+    },
+    {
+      "ref": "R28",
+      "code": "C22939",
+      "value": "2R2",
+      "ch": "B",
+      "role": "gate",
+      "nets": {
+        "1": "GL2_B",
+        "2": "G7_B"
+      }
+    },
+    {
+      "ref": "Q18",
+      "code": "C86513",
+      "value": "CSD18540Q5B",
+      "ch": "B",
+      "role": "GL2",
+      "nets": {
+        "1": "IS_B",
+        "2": "IS_B",
+        "3": "IS_B",
+        "4": "G8_B",
+        "5": "M2_B",
+        "6": "M2_B",
+        "7": "M2_B",
+        "8": "M2_B"
+      }
+    },
+    {
+      "ref": "R29",
+      "code": "C22939",
+      "value": "2R2",
+      "ch": "B",
+      "role": "gate",
+      "nets": {
+        "1": "GL2_B",
+        "2": "G8_B"
+      }
+    },
+    {
+      "ref": "R30",
+      "code": "C21189",
+      "value": "0R",
+      "ch": "B",
+      "role": "kelvin+",
+      "nets": {
+        "1": "IS_B",
+        "2": "SP_B"
+      }
+    },
+    {
+      "ref": "R31",
+      "code": "C21189",
+      "value": "0R",
+      "ch": "B",
+      "role": "kelvin-",
+      "nets": {
+        "1": "GND",
+        "2": "SN_B"
+      }
+    },
+    {
+      "ref": "R32",
+      "code": "C22967",
+      "value": "27k",
+      "ch": "B",
+      "role": "ref-hi",
+      "nets": {
+        "1": "AVDD_B",
+        "2": "VREF_B"
+      }
+    },
+    {
+      "ref": "R33",
+      "code": "C25804",
+      "value": "10k",
+      "ch": "B",
+      "role": "ref-lo",
+      "nets": {
+        "1": "VREF_B",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "R34",
+      "code": "C23231",
+      "value": "68k",
+      "ch": "B",
+      "role": "idrive",
+      "nets": {
+        "1": "AVDD_B",
+        "2": "IDRIVE_B"
+      }
+    },
+    {
+      "ref": "R35",
+      "code": "C25804",
+      "value": "10k",
+      "ch": "B",
+      "role": "fault-pu",
+      "nets": {
+        "1": "VIO_B",
+        "2": "FAULT_B"
+      }
+    },
+    {
+      "ref": "R36",
+      "code": "C25804",
+      "value": "10k",
+      "ch": "B",
+      "role": "sns-pu",
+      "nets": {
+        "1": "VIO_B",
+        "2": "SNS_B"
+      }
+    },
+    {
+      "ref": "R37",
+      "code": "C25804",
+      "value": "10k",
+      "ch": "B",
+      "role": "sleep-pd",
+      "nets": {
+        "1": "SLEEP_B",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "R38",
+      "code": "C25804",
+      "value": "10k",
+      "ch": "B",
+      "role": "en-pd",
+      "nets": {
+        "1": "PWM_B",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "R39",
+      "code": "C25804",
+      "value": "10k",
+      "ch": "B",
+      "role": "so-scale",
+      "nets": {
+        "1": "SO_B",
+        "2": "ADC_B"
+      }
+    },
+    {
+      "ref": "R40",
+      "code": "C25804",
+      "value": "10k",
+      "ch": "B",
+      "role": "adc-lo",
+      "nets": {
+        "1": "ADC_B",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "C21",
+      "code": "C14663",
+      "value": "100n",
+      "ch": "B",
+      "role": "vm-bypass",
+      "nets": {
+        "1": "VM",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "C22",
+      "code": "C15849",
+      "value": "1u",
+      "ch": "B",
+      "role": "cp-store",
+      "nets": {
+        "1": "VCP_B",
+        "2": "VM"
+      }
+    },
+    {
+      "ref": "C23",
+      "code": "C14663",
+      "value": "100n",
+      "ch": "B",
+      "role": "cp-fly",
+      "nets": {
+        "1": "CPH_B",
+        "2": "CPL_B"
+      }
+    },
+    {
+      "ref": "C24",
+      "code": "C15849",
+      "value": "1u",
+      "ch": "B",
+      "role": "analog",
+      "nets": {
+        "1": "AVDD_B",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "C25",
+      "code": "C15849",
+      "value": "1u",
+      "ch": "B",
+      "role": "digital",
+      "nets": {
+        "1": "DVDD_B",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "C26",
+      "code": "C1588",
+      "value": "1n",
+      "ch": "B",
+      "role": "sense",
+      "nets": {
+        "1": "SP_B",
+        "2": "SN_B"
+      }
+    },
+    {
+      "ref": "C27",
+      "code": "C14663",
+      "value": "100n",
+      "ch": "B",
+      "role": "ref",
+      "nets": {
+        "1": "VREF_B",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "C28",
+      "code": "C1588",
+      "value": "1n",
+      "ch": "B",
+      "role": "adc",
+      "nets": {
+        "1": "ADC_B",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "C29",
+      "code": "C13585",
+      "value": "10u 50V",
+      "ch": "B",
+      "role": "bridge1",
+      "nets": {
+        "1": "VM",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "C30",
+      "code": "C13585",
+      "value": "10u 50V",
+      "ch": "B",
+      "role": "bridge2",
+      "nets": {
+        "1": "VM",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "C31",
+      "code": "C46867056",
+      "value": "470u 35V",
+      "ch": "B",
+      "role": "bulk1",
+      "nets": {
+        "1": "VM",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "C32",
+      "code": "C46867056",
+      "value": "470u 35V",
+      "ch": "B",
+      "role": "bulk2",
+      "nets": {
+        "1": "VM",
+        "2": "GND"
+      }
+    }
+  ]
+}

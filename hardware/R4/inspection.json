@@ -1,0 +1,295 @@
+{
+  "version": "4.1.148.7025a4ca",
+  "date": "2026-12-30",
+  "mode": "HALF_OFFLINE",
+  "archive": {
+    "name": "DRV8701E-Dual-R4.epro2",
+    "sha256": "07b167d2f27896e332eb32c8c7254e872d4aad8fb0a9f4947f2a47df2c65f997",
+    "export": "sys_FileManager.getProjectFile",
+    "import": "sys_FileManager.importProjectByProjectFile",
+    "importOption": "ImportDocument"
+  },
+  "checks": {
+    "eprj2": {
+      "checkedAt": 1798620301672,
+      "pcb.png": "2ea2d7ac1a39b7ab81f1b36471231a3c0f3794a1cd15dafc18dcd334b1b534cd",
+      "positions.tsv": "657e4e37ad95c11a1c9b486768ac507493507c43ec8878e63e323207ecb7a5dd"
+    },
+    "eprj3": {
+      "checkedAt": 1798620341928,
+      "pcb.png": "2ea2d7ac1a39b7ab81f1b36471231a3c0f3794a1cd15dafc18dcd334b1b534cd",
+      "positions.tsv": "657e4e37ad95c11a1c9b486768ac507493507c43ec8878e63e323207ecb7a5dd"
+    }
+  },
+  "common_results": {
+    "layerIds": {
+      "active": [
+        1,
+        2,
+        15,
+        16
+      ],
+      "stack": [
+        1,
+        15,
+        16,
+        2
+      ]
+    },
+    "schematic": {
+      "count": 89,
+      "pins": 332,
+      "matched": 332,
+      "nets": 66,
+      "errors": [],
+      "drc": [],
+      "overlap": {
+        "checkedCount": 89,
+        "overlaps": [],
+        "uncheckedComponents": []
+      }
+    },
+    "stackup": [
+      {
+        "layerId": 3,
+        "layerName": "Top Silkscreen Layer",
+        "layerType": "TOP_SILK",
+        "kind": "other",
+        "material": null,
+        "thicknessMil": 0,
+        "permittivity": 0
+      },
+      {
+        "layerId": 7,
+        "layerName": "Top Paste Mask Layer",
+        "layerType": "TOP_PASTE_MASK",
+        "kind": "other",
+        "material": null,
+        "thicknessMil": 0,
+        "permittivity": 0
+      },
+      {
+        "layerId": 5,
+        "layerName": "Top Solder Mask Layer",
+        "layerType": "TOP_SOLDER_MASK",
+        "kind": "other",
+        "material": "",
+        "thicknessMil": 0.394,
+        "permittivity": 3.3
+      },
+      {
+        "layerId": 1,
+        "layerName": "Top Layer",
+        "layerType": "TOP",
+        "kind": "copper",
+        "material": null,
+        "thicknessMil": 1.379,
+        "permittivity": 0
+      },
+      {
+        "layerId": 361,
+        "layerName": "Dielectric1",
+        "layerType": "SUBSTRATE",
+        "kind": "dielectric",
+        "material": "FR4",
+        "thicknessMil": 9.843,
+        "permittivity": 4.5
+      },
+      {
+        "layerId": 15,
+        "layerName": "Inner1",
+        "layerType": "SIGNAL",
+        "kind": "copper",
+        "material": null,
+        "thicknessMil": 1.3779999999999997,
+        "permittivity": 0
+      },
+      {
+        "layerId": 362,
+        "layerName": "Dielectric2",
+        "layerType": "SUBSTRATE",
+        "kind": "dielectric",
+        "material": "FR4",
+        "thicknessMil": 37.008,
+        "permittivity": 4.5
+      },
+      {
+        "layerId": 16,
+        "layerName": "Inner2",
+        "layerType": "SIGNAL",
+        "kind": "copper",
+        "material": null,
+        "thicknessMil": 1.3779999999999997,
+        "permittivity": 0
+      },
+      {
+        "layerId": 363,
+        "layerName": "Dielectric3",
+        "layerType": "SUBSTRATE",
+        "kind": "dielectric",
+        "material": "FR4",
+        "thicknessMil": 9.843,
+        "permittivity": 4.5
+      },
+      {
+        "layerId": 2,
+        "layerName": "Bottom Layer",
+        "layerType": "BOTTOM",
+        "kind": "copper",
+        "material": null,
+        "thicknessMil": 1.3779999999999997,
+        "permittivity": 0
+      },
+      {
+        "layerId": 6,
+        "layerName": "Bottom Solder Mask Layer",
+        "layerType": "BOT_SOLDER_MASK",
+        "kind": "other",
+        "material": "",
+        "thicknessMil": 0.394,
+        "permittivity": 3.3
+      },
+      {
+        "layerId": 8,
+        "layerName": "Bottom Paste Mask Layer",
+        "layerType": "BOT_PASTE_MASK",
+        "kind": "other",
+        "material": null,
+        "thicknessMil": 0,
+        "permittivity": 0
+      },
+      {
+        "layerId": 4,
+        "layerName": "Bottom Silkscreen Layer",
+        "layerType": "BOT_SILK",
+        "kind": "other",
+        "material": null,
+        "thicknessMil": 0,
+        "permittivity": 0
+      }
+    ],
+    "pads": {
+      "physical": 358,
+      "mismatch": []
+    },
+    "pcb": {
+      "nets": [],
+      "rats": {
+        "items": [],
+        "hasMore": false,
+        "total": 0
+      },
+      "d": {
+        "state": "passed",
+        "totalCount": 0,
+        "failedItems": 0,
+        "violations": [],
+        "groups": [
+          {
+            "name": "Clearance Error",
+            "count": 0
+          },
+          {
+            "name": "Clearance Error in the same footprint",
+            "count": 0
+          },
+          {
+            "name": "Physical Error",
+            "count": 0
+          },
+          {
+            "name": "Differential Pair Error",
+            "count": 0
+          },
+          {
+            "name": "Connection Error",
+            "count": 0
+          },
+          {
+            "name": "Netlist Error",
+            "count": 0
+          },
+          {
+            "name": "Panel Interference",
+            "count": 0
+          },
+          {
+            "name": "Creepage Error",
+            "count": 0
+          }
+        ]
+      },
+      "lines": 562,
+      "vias": 811,
+      "fills": 215,
+      "pours": 3
+    },
+    "matchedAndConnected": true,
+    "cam": {
+      "copper": {
+        "GTL": {
+          "filename": "Gerber_TopLayer.GTL",
+          "regions": 57
+        },
+        "G1": {
+          "filename": "Gerber_InnerLayer1.G1",
+          "regions": 58
+        },
+        "G2": {
+          "filename": "Gerber_InnerLayer2.G2",
+          "regions": 57
+        },
+        "GBL": {
+          "filename": "Gerber_BottomLayer.GBL",
+          "regions": 48
+        }
+      },
+      "outline_mm": [
+        88,
+        99.5
+      ],
+      "drills": {
+        "NPTH_Through": 4,
+        "PTH_Through_Via": 811,
+        "PTH_Through": 851
+      },
+      "placed": 89,
+      "uniquePadLocations": 358,
+      "logicalPins": 332,
+      "distinctNets": 66,
+      "probeRecords": 398
+    }
+  },
+  "formatSummary": {
+    "panel/Panel1.epan2": {
+      "error": 0,
+      "warning": 0,
+      "info": 0,
+      "byCode": {}
+    },
+    "pcb/PCB1.epcb2": {
+      "error": 0,
+      "warning": 0,
+      "info": 1,
+      "byCode": {
+        "REF_UNVERIFIABLE": 1
+      }
+    },
+    "sch/Schematic1/P1.esch2": {
+      "error": 0,
+      "warning": 0,
+      "info": 1,
+      "byCode": {
+        "REF_UNVERIFIABLE": 1
+      }
+    },
+    "sch/Schematic1/Schematic1.ecfg": {
+      "error": 0,
+      "warning": 0,
+      "info": 1,
+      "byCode": {
+        "REF_UNVERIFIABLE": 1
+      }
+    }
+  }
+}

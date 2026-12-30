@@ -1,0 +1,233 @@
+{
+  "units": "mm",
+  "vias": 811,
+  "scope": "Design level only. Checks matching mask flashes and computes nominal distances. Fabrication adjustments, tolerances and tenting quality are not modelled.",
+  "drills": {
+    "plated_including_vias": {
+      "count": 851,
+      "diameter_counts_mm": {
+        "0.3": 82,
+        "0.4": 729,
+        "1.0": 24,
+        "2.0": 8,
+        "2.3": 8
+      },
+      "maximum_position_or_diameter_delta_mm": 2.1e-06
+    },
+    "via_subset": {
+      "count": 811,
+      "diameter_counts_mm": {
+        "0.3": 82,
+        "0.4": 729
+      },
+      "maximum_position_or_diameter_delta_mm": 1.7e-06
+    },
+    "nonplated": {
+      "count": 4,
+      "diameter_counts_mm": {
+        "3.2": 4
+      },
+      "maximum_position_or_diameter_delta_mm": 1.2e-06
+    }
+  },
+  "top": {
+    "mask_opening_count": 362,
+    "maximum_center_delta_mm": 0.0,
+    "different_net_mask_web": [
+      0.0983,
+      "U2.23",
+      "U2.22"
+    ],
+    "opening_to_via_copper": [
+      0.1208,
+      "R10.2",
+      "SP_A",
+      24.9,
+      42.97
+    ],
+    "opening_to_via_drill": [
+      0.2708,
+      "R10.2",
+      "SP_A",
+      24.9,
+      42.97
+    ],
+    "terminal_mask_opening_wh": {
+      "J2": [
+        [
+          3.3,
+          3.3
+        ],
+        [
+          3.3,
+          3.3
+        ],
+        [
+          3.3,
+          3.3
+        ],
+        [
+          3.3,
+          3.3
+        ],
+        [
+          3.3,
+          3.3
+        ],
+        [
+          3.3,
+          3.3
+        ],
+        [
+          3.3,
+          3.3
+        ],
+        [
+          3.3,
+          3.3
+        ]
+      ],
+      "J4": [
+        [
+          3.4,
+          3.4
+        ],
+        [
+          3.4,
+          3.4
+        ],
+        [
+          3.4,
+          3.4
+        ],
+        [
+          3.4,
+          3.4
+        ]
+      ],
+      "J14": [
+        [
+          3.4,
+          3.4
+        ],
+        [
+          3.4,
+          3.4
+        ],
+        [
+          3.4,
+          3.4
+        ],
+        [
+          3.4,
+          3.4
+        ]
+      ]
+    },
+    "terminal_opening_to_via_drill": {
+      "J2": 0.9504,
+      "J4": 1.2004,
+      "J14": 1.2004
+    }
+  },
+  "bottom": {
+    "mask_opening_count": 44,
+    "maximum_center_delta_mm": 0.0,
+    "different_net_mask_web": [
+      0.9384,
+      "J11.3",
+      "J11.4"
+    ],
+    "opening_to_via_copper": [
+      0.2009,
+      "C12.2",
+      "GND",
+      20.5,
+      74.15
+    ],
+    "opening_to_via_drill": [
+      0.4009,
+      "C12.2",
+      "GND",
+      20.5,
+      74.15
+    ],
+    "terminal_mask_opening_wh": {
+      "J2": [
+        [
+          3.3,
+          3.3
+        ],
+        [
+          3.3,
+          3.3
+        ],
+        [
+          3.3,
+          3.3
+        ],
+        [
+          3.3,
+          3.3
+        ],
+        [
+          3.3,
+          3.3
+        ],
+        [
+          3.3,
+          3.3
+        ],
+        [
+          3.3,
+          3.3
+        ],
+        [
+          3.3,
+          3.3
+        ]
+      ],
+      "J4": [
+        [
+          3.4,
+          3.4
+        ],
+        [
+          3.4,
+          3.4
+        ],
+        [
+          3.4,
+          3.4
+        ],
+        [
+          3.4,
+          3.4
+        ]
+      ],
+      "J14": [
+        [
+          3.4,
+          3.4
+        ],
+        [
+          3.4,
+          3.4
+        ],
+        [
+          3.4,
+          3.4
+        ],
+        [
+          3.4,
+          3.4
+        ]
+      ]
+    },
+    "terminal_opening_to_via_drill": {
+      "J2": 0.9504,
+      "J4": 1.2004,
+      "J14": 1.2004
+    }
+  }
+}

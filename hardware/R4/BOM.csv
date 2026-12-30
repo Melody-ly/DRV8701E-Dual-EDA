@@ -1,0 +1,18 @@
+﻿立创编号,厂商型号或库名,品牌,封装,标称值,数量,位号,选型与装配说明,商品详情
+C90964,DRV8701ERGER,TI(德州仪器),VQFN-24-EP(4x4),DRV8701E,2,U1 U2,PH/EN，24 引脚及散热焊盘，须核对 E 版本,https://item.szlcsc.com/92152.html?asst=lcsc_agent
+C86513,CSD18540Q5B,TI(德州仪器),VSON-8(5x6),CSD18540Q5B,16,Q1 Q2 Q3 Q4 Q5 Q6 Q7 Q8 Q11 Q12 Q13 Q14 Q15 Q16 Q17 Q18,60 V N 沟道，每半桥的上下开关各用 2 只并联,https://item.szlcsc.com/87690.html?asst=lcsc_agent
+C124381,B-2100S08P-A110,Ckmtw(灿科盟),"插件,P=2.54mm",CTRL 3V3,2,J1 J11,1×8，1 脚 GND，2 脚为外供 3.3 V 上拉电源，禁止通过排针给电机供电。,https://item.szlcsc.com/125656.html?asst=lcsc_agent
+C3820125,1986242-2,TE Connectivity,R4_1986242-2_P15_H2.00,12 V 总输入,1,J2,自定义通孔封装，2 极 15 mm，每极 4 脚，8 孔 Ø2.00 mm。进线朝板上边，元件面俯视左 VM、右 GND。壳体中心为原点。125 A 为端子最大接触电流，整板 120 A 脉冲须另验温升和压降。,https://item.szlcsc.com/4387799.html?asst=lcsc_agent
+C475108,KF135T-10.16-2P,KEFA(科发),R4_KF135T_P10.16_H2.30,电机输出,2,J4 J14,自定义通孔封装，2 极 10.16 mm，每极 2 脚，4 孔 Ø2.30 mm。进线朝板下边，左 M2、右 M1。IEC 57 A，UL B 类 65 A。每路 60 A、1 秒脉冲须单独验证，装配前核对成品孔与接线空间。,https://item.szlcsc.com/481604.html?asst=lcsc_agent
+C3007583,SMDJ16A,SUNMATE(森美特),SMC(DO-214AB),SMDJ16A,2,D1 D2,单向。阴极接 VM，VRWM 16 V。制动回灌能量需另行处置,https://item.szlcsc.com/3496356.html?asst=lcsc_agent
+C844088,WSLP39211L000FEA,VISHAY(威世),3921,1mR 9W,2,R1 R21,1 mΩ，±1%，按端子温度降额。两端各自引出采样,https://item.szlcsc.com/903662.html?asst=lcsc_agent
+C22939,0603WAF220KT5E,UNI-ROYAL(厚声),0603,2R2,16,R2 R3 R4 R5 R6 R7 R8 R9 R22 R23 R24 R25 R26 R27 R28 R29,2.2 Ω，±1%，100 mW。每管一只，首板复核栅波形,https://item.szlcsc.com/23666.html?asst=lcsc_agent
+C21189,0603WAF0000T5E,UNI-ROYAL(厚声),0603,0R,4,R10 R11 R30 R31,0 Ω，取样桥接，禁止承载电机电流,https://item.szlcsc.com/21903.html?asst=lcsc_agent
+C22967,0603WAF2702T5E,UNI-ROYAL(厚声),0603,27k,2,R12 R32,27 kΩ，±1%，100 mW。VREF 上臂,https://item.szlcsc.com/23694.html?asst=lcsc_agent
+C25804,0603WAF1002T5E,UNI-ROYAL(厚声),0603,10k,14,R13 R15 R16 R17 R18 R19 R20 R33 R35 R36 R37 R38 R39 R40,10 kΩ，±1%，100 mW。分压、上拉、下拉,https://item.szlcsc.com/26547.html?asst=lcsc_agent
+C23231,0603WAF6802T5E,UNI-ROYAL(厚声),0603,68k,2,R14 R34,68 kΩ，±1%，100 mW。IDRIVE 接 AVDD,https://item.szlcsc.com/23958.html?asst=lcsc_agent
+C1588,CL10B102KB8NNNC,SAMSUNG(三星),0603,1n,4,C6 C8 C26 C28,1 nF，50 V，±10%，X7R。差分采样及 ADC 滤波,https://item.szlcsc.com/1940.html?asst=lcsc_agent
+C14663,CC0603KRX7R9BB104,YAGEO(国巨),0603,100n,6,C1 C3 C7 C21 C23 C27,100 nF，50 V，±10%，X7R。VM、飞跨与基准滤波,https://item.szlcsc.com/15331.html?asst=lcsc_agent
+C15849,CL10A105KB8NNNC,SAMSUNG(三星),0603,1u,6,C2 C4 C5 C22 C24 C25,1 µF，50 V，±10%，X5R。电荷泵和稳压输出，复核直流偏压后的有效电容,https://item.szlcsc.com/16531.html?asst=lcsc_agent
+C13585,CL31A106KBHNNNE,SAMSUNG(三星),1206,10u 50V,4,C9 C10 C29 C30,10 µF，50 V，±10%，X5R。半桥去耦，复核直流偏压后的有效电容,https://item.szlcsc.com/14236.html?asst=lcsc_agent
+C46867056,470UF35VG170GF,Econd(米朗电子),"插件,D10xL17mm",470u 35V,4,C11 C12 C31 C32,470 µF，35 V，±20%，有极性，脚距 5 mm。每只 1.21 A @ 100 kHz，须另核母线纹波,https://item.szlcsc.com/49031921.html?asst=lcsc_agent

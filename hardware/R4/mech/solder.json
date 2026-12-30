@@ -1,0 +1,280 @@
+{
+  "scope": "2D nominal. Masks estimated using uniform radial expansion. No via mask openings assumed. Check final CAM for tenting, solder bridges and actual mask webs. No tolerance, conductor bundle, heat or process verification.",
+  "units": "mm",
+  "pad_mask_extra_assumed": 0.0508,
+  "pad_count": 358,
+  "via_count": 811,
+  "minimum_pad_to_via_ring": [
+    0.1716,
+    "R10.2",
+    "SP_A",
+    "SP_A",
+    24.9,
+    42.97
+  ],
+  "minimum_pad_to_via_ring_different_net": [
+    0.1875,
+    "C23.2",
+    "CPL_B",
+    "GND",
+    60.3125,
+    31.0625
+  ],
+  "minimum_opening_to_via_ring": [
+    0.1208,
+    "R10.2",
+    "SP_A",
+    "SP_A",
+    24.9,
+    42.97
+  ],
+  "minimum_opening_to_via_ring_different_net": [
+    0.1367,
+    "C23.2",
+    "CPL_B",
+    "GND",
+    60.3125,
+    31.0625
+  ],
+  "minimum_opening_to_drill": [
+    0.2708,
+    "R10.2",
+    "SP_A",
+    "SP_A",
+    24.9,
+    42.97
+  ],
+  "minimum_via_drill_to_drill": [
+    0.5,
+    "GH1_A",
+    "PH_A",
+    24.8,
+    33.25,
+    24.8,
+    32.45
+  ],
+  "minimum_different_net_land_gap": [
+    0.1999,
+    "U1.16",
+    "U1.15",
+    "GND",
+    "PH_A"
+  ],
+  "estimated_minimum_mask_web_different_net": [
+    0.0983,
+    "U1.16",
+    "U1.15",
+    "GND",
+    "PH_A"
+  ],
+  "same_part_net_merged_copper_pairs": 64,
+  "distinct_components_merged_copper_pairs": [],
+  "via_ring_under_pad_opening": [],
+  "via_drill_under_pad_opening": [],
+  "screw_terminals": {
+    "J2": {
+      "land_to_nearest_via": [
+        0.8004,
+        "J2.2",
+        "GND",
+        "GND",
+        56.2,
+        71.45
+      ],
+      "land_to_nearest_drill": [
+        1.0004,
+        "J2.2",
+        "GND",
+        "GND",
+        56.2,
+        71.45
+      ],
+      "opening_to_nearest_drill": [
+        0.9496,
+        "J2.2",
+        "GND",
+        "GND",
+        56.2,
+        71.45
+      ],
+      "opening_to_different_net_via_ring": [
+        4.0781,
+        "J2.1",
+        "VM",
+        "GND",
+        28.55,
+        72.48
+      ],
+      "minimum_nominal_annular_ring": 0.6
+    },
+    "J4": {
+      "land_to_nearest_via": [
+        1.0504,
+        "J4.1",
+        "M2_A",
+        "M2_A",
+        13.82,
+        16.48
+      ],
+      "land_to_nearest_drill": [
+        1.2504,
+        "J4.1",
+        "M2_A",
+        "M2_A",
+        13.82,
+        16.48
+      ],
+      "opening_to_nearest_drill": [
+        1.1996,
+        "J4.1",
+        "M2_A",
+        "M2_A",
+        13.82,
+        16.48
+      ],
+      "opening_to_different_net_via_ring": [
+        4.9594,
+        "J4.2",
+        "M1_A",
+        "M2_A",
+        20.02,
+        16.48
+      ],
+      "minimum_nominal_annular_ring": 0.5
+    },
+    "J14": {
+      "land_to_nearest_via": [
+        1.0504,
+        "J14.1",
+        "M2_B",
+        "M2_B",
+        64.02,
+        16.48
+      ],
+      "land_to_nearest_drill": [
+        1.2504,
+        "J14.1",
+        "M2_B",
+        "M2_B",
+        64.02,
+        16.48
+      ],
+      "opening_to_nearest_drill": [
+        1.1996,
+        "J14.1",
+        "M2_B",
+        "M2_B",
+        64.02,
+        16.48
+      ],
+      "opening_to_different_net_via_ring": [
+        4.9594,
+        "J14.1",
+        "M2_B",
+        "M1_B",
+        67.98,
+        16.48
+      ],
+      "minimum_nominal_annular_ring": 0.5
+    }
+  },
+  "source": "native PCB",
+  "mounts": [
+    {
+      "x": 4.25,
+      "y": 4.25,
+      "head_diameter": 7,
+      "head_to_nearest": [
+        3.35,
+        "J4 body"
+      ],
+      "head_to_edge": 0.75,
+      "head_to_surface_fill": [
+        1.0,
+        "M2_A",
+        1
+      ],
+      "head_to_via": [
+        5.6764,
+        "M2_A"
+      ],
+      "head_to_surface_track": [
+        15.6214,
+        "GND",
+        1
+      ]
+    },
+    {
+      "x": 83.75,
+      "y": 4.25,
+      "head_diameter": 7,
+      "head_to_nearest": [
+        4.09,
+        "J14 body"
+      ],
+      "head_to_edge": 0.75,
+      "head_to_surface_fill": [
+        1.0,
+        "M1_B",
+        1
+      ],
+      "head_to_via": [
+        5.6764,
+        "M1_B"
+      ],
+      "head_to_surface_track": [
+        15.9662,
+        "ADC_B",
+        1
+      ]
+    },
+    {
+      "x": 4.25,
+      "y": 95.25,
+      "head_diameter": 7,
+      "head_to_nearest": [
+        6.8702,
+        "D1 pad1"
+      ],
+      "head_to_edge": 0.75,
+      "head_to_surface_fill": [
+        1.1,
+        "VM",
+        1
+      ],
+      "head_to_via": [
+        8.7997,
+        "VM"
+      ],
+      "head_to_surface_track": [
+        34.0113,
+        "G5_A",
+        1
+      ]
+    },
+    {
+      "x": 83.75,
+      "y": 95.25,
+      "head_diameter": 7,
+      "head_to_nearest": [
+        6.8702,
+        "D2 pad1"
+      ],
+      "head_to_edge": 0.75,
+      "head_to_surface_fill": [
+        1.1,
+        "VM",
+        1
+      ],
+      "head_to_via": [
+        8.7997,
+        "VM"
+      ],
+      "head_to_surface_track": [
+        33.7004,
+        "GH1_B",
+        1
+      ]
+    }
+  ]
+}

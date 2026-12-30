@@ -1,0 +1,26 @@
+{
+  "references": 89,
+  "supplier_codes": 17,
+  "schematic_matches_pcb": true,
+  "manufacturer_part_not_in_embedded_library": [
+    "J1",
+    "J11"
+  ],
+  "custom_terminals": {
+    "J2": {
+      "code": "C3820125",
+      "mpn": "1986242-2",
+      "footprint": "R4_1986242-2_P15_H2.00"
+    },
+    "J4": {
+      "code": "C475108",
+      "mpn": "KF135T-10.16-2P",
+      "footprint": "R4_KF135T_P10.16_H2.30"
+    },
+    "J14": {
+      "code": "C475108",
+      "mpn": "KF135T-10.16-2P",
+      "footprint": "R4_KF135T_P10.16_H2.30"
+    }
+  }
+}
