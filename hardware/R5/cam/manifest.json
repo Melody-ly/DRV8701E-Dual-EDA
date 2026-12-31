@@ -1,0 +1,69 @@
+{
+  "gerber-review.zip": {
+    "bytes": 141662,
+    "sha256": "3d2941964eb1e3856c347f085fce6da9cf29cec3e2c25df3dc69292f97729266",
+    "files": {
+      "Gerber_TopLayer.GTL": 52318,
+      "Gerber_BottomLayer.GBL": 32900,
+      "Gerber_TopSilkscreenLayer.GTO": 91554,
+      "Gerber_BottomSilkscreenLayer.GBO": 637,
+      "Gerber_TopSolderMaskLayer.GTS": 10845,
+      "Gerber_BottomSolderMaskLayer.GBS": 2039,
+      "Gerber_TopPasteMaskLayer.GTP": 52493,
+      "Gerber_BoardOutlineLayer.GKO": 884,
+      "Gerber_DocumentLayer.GDL": 4212,
+      "Gerber_InnerLayer1.G1": 143772,
+      "Gerber_InnerLayer2.G2": 74151,
+      "Gerber_DrillDrawingLayer.GDD": 170658,
+      "Drill_PTH_Through.DRL": 10972,
+      "Drill_NPTH_Through.DRL": 243,
+      "Drill_PTH_Through_Via.DRL": 10304,
+      "FlyingProbeTesting.json": 41441,
+      "PCB下单必读.txt": 94
+    }
+  },
+  "positions.tsv": {
+    "bytes": 21489,
+    "sha256": "7a3b289f95fdd60839eb4446c491fbe410ad274fd4bbe8453cd5c886e4a2ce51"
+  },
+  "pcb.png": {
+    "bytes": 403966,
+    "sha256": "aa33f1535a279772cc819dede6a74291f91e326a5adc73cc315a258a60a5651d"
+  },
+  "checks": {
+    "copper": {
+      "GTL": {
+        "filename": "Gerber_TopLayer.GTL",
+        "regions": 68
+      },
+      "G1": {
+        "filename": "Gerber_InnerLayer1.G1",
+        "regions": 60
+      },
+      "G2": {
+        "filename": "Gerber_InnerLayer2.G2",
+        "regions": 64
+      },
+      "GBL": {
+        "filename": "Gerber_BottomLayer.GBL",
+        "regions": 59
+      }
+    },
+    "outline_mm": [
+      88,
+      92.0
+    ],
+    "drills": {
+      "NPTH_Through": 4,
+      "PTH_Through_Via": 814,
+      "PTH_Through": 850
+    },
+    "placed": 89,
+    "uniquePadLocations": 352,
+    "logicalPins": 332,
+    "distinctNets": 66,
+    "probeRecords": 390,
+    "electricalProbeRecords": 386,
+    "isolatedMechanicalSlots": 2
+  }
+}

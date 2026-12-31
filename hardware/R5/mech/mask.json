@@ -1,0 +1,263 @@
+{
+  "units": "mm",
+  "vias": 814,
+  "scope": "Design level only. Checks matching mask flashes and computes nominal distances. Fabrication adjustments, tolerances and tenting quality are not modelled.",
+  "J2": {
+    "copper_flashes_by_layer": {
+      "GTL": 4,
+      "G1": 4,
+      "G2": 4,
+      "GBL": 4
+    },
+    "distinct_probe_xy_name_net": [
+      [
+        37.25,
+        90.4,
+        "J2_999",
+        "NET_1"
+      ],
+      [
+        40.4,
+        84.4,
+        "J2_3",
+        "VM"
+      ],
+      [
+        47.6,
+        84.4,
+        "J2_4",
+        "GND"
+      ],
+      [
+        50.75,
+        90.4,
+        "J2_999",
+        "NET_2"
+      ]
+    ],
+    "retaining_tab_generated_probe_names": [
+      "NET_1",
+      "NET_2"
+    ]
+  },
+  "drills": {
+    "plated_including_vias": {
+      "count": 850,
+      "round_count": 848,
+      "slot_count": 2,
+      "slot_xywh_mm": [
+        [
+          37.25,
+          90.4,
+          0.85,
+          1.95
+        ],
+        [
+          50.75,
+          90.4,
+          0.85,
+          1.95
+        ]
+      ],
+      "round_diameter_counts_mm": {
+        "0.3": 82,
+        "0.4": 732,
+        "1.0": 24,
+        "2.3": 8,
+        "2.95": 2
+      },
+      "maximum_position_or_diameter_delta_mm": 2e-06
+    },
+    "via_subset": {
+      "count": 814,
+      "round_count": 814,
+      "slot_count": 0,
+      "slot_xywh_mm": [],
+      "round_diameter_counts_mm": {
+        "0.3": 82,
+        "0.4": 732
+      },
+      "maximum_position_or_diameter_delta_mm": 1.7e-06
+    },
+    "nonplated": {
+      "count": 4,
+      "round_count": 4,
+      "slot_count": 0,
+      "slot_xywh_mm": [],
+      "round_diameter_counts_mm": {
+        "3.2": 4
+      },
+      "maximum_position_or_diameter_delta_mm": 1.2e-06
+    }
+  },
+  "top": {
+    "mask_opening_count": 358,
+    "maximum_center_delta_mm": 0.0,
+    "minimum_anchor_mask_to_board_edge": 0.275,
+    "different_net_mask_web": [
+      0.0983,
+      "U2.23",
+      "U2.22"
+    ],
+    "opening_to_via_copper": [
+      0.1208,
+      "R10.2",
+      "SP_A",
+      24.9,
+      42.97
+    ],
+    "opening_to_via_drill": [
+      0.2708,
+      "R10.2",
+      "SP_A",
+      24.9,
+      42.97
+    ],
+    "terminal_mask_opening_wh": {
+      "J2": [
+        [
+          4.7,
+          4.7
+        ],
+        [
+          4.7,
+          4.7
+        ],
+        [
+          1.65,
+          2.65
+        ],
+        [
+          1.65,
+          2.65
+        ]
+      ],
+      "J4": [
+        [
+          3.4,
+          3.4
+        ],
+        [
+          3.4,
+          3.4
+        ],
+        [
+          3.4,
+          3.4
+        ],
+        [
+          3.4,
+          3.4
+        ]
+      ],
+      "J14": [
+        [
+          3.4,
+          3.4
+        ],
+        [
+          3.4,
+          3.4
+        ],
+        [
+          3.4,
+          3.4
+        ],
+        [
+          3.4,
+          3.4
+        ]
+      ]
+    },
+    "terminal_opening_to_via_drill": {
+      "J2": 0.7015,
+      "J4": 1.2004,
+      "J14": 1.2004
+    }
+  },
+  "bottom": {
+    "mask_opening_count": 40,
+    "maximum_center_delta_mm": 0.0,
+    "minimum_anchor_mask_to_board_edge": 0.275,
+    "different_net_mask_web": [
+      0.9384,
+      "J11.3",
+      "J11.4"
+    ],
+    "opening_to_via_copper": [
+      0.2009,
+      "C12.2",
+      "GND",
+      20.5,
+      74.15
+    ],
+    "opening_to_via_drill": [
+      0.4009,
+      "C12.2",
+      "GND",
+      20.5,
+      74.15
+    ],
+    "terminal_mask_opening_wh": {
+      "J2": [
+        [
+          4.7,
+          4.7
+        ],
+        [
+          4.7,
+          4.7
+        ],
+        [
+          1.65,
+          2.65
+        ],
+        [
+          1.65,
+          2.65
+        ]
+      ],
+      "J4": [
+        [
+          3.4,
+          3.4
+        ],
+        [
+          3.4,
+          3.4
+        ],
+        [
+          3.4,
+          3.4
+        ],
+        [
+          3.4,
+          3.4
+        ]
+      ],
+      "J14": [
+        [
+          3.4,
+          3.4
+        ],
+        [
+          3.4,
+          3.4
+        ],
+        [
+          3.4,
+          3.4
+        ],
+        [
+          3.4,
+          3.4
+        ]
+      ]
+    },
+    "terminal_opening_to_via_drill": {
+      "J2": 0.7015,
+      "J4": 1.2004,
+      "J14": 1.2004
+    }
+  }
+}

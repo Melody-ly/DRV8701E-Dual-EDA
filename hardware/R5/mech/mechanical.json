@@ -1,0 +1,657 @@
+{
+  "scope": "Nominal top view. Layer 48 body outlines, terminal bodies based on supplier drawings. No wire bends, solder, component tolerances, enclosure or thermal model.",
+  "units": "mm",
+  "board": [
+    88.0,
+    92.0
+  ],
+  "corner_radius": 2.5,
+  "components": 89,
+  "pads": 354,
+  "nonterminal_body_to_edge": [
+    1.2,
+    "C11"
+  ],
+  "terminal_body_to_edge": [
+    -7.8,
+    "J2"
+  ],
+  "pad_to_edge": [
+    0.325,
+    "J2 pad_fix_left"
+  ],
+  "wire_access": [
+    {
+      "connector": "J2",
+      "face_at_or_beyond_edge": true,
+      "obstacles": []
+    },
+    {
+      "connector": "J4",
+      "obstacles": []
+    },
+    {
+      "connector": "J14",
+      "obstacles": []
+    }
+  ],
+  "minimum_body_gap": [
+    0.8,
+    "C10",
+    "C12"
+  ],
+  "minimum_envelope_gap": [
+    0.7362,
+    "C10 pad2",
+    "C12 body"
+  ],
+  "intersections": [],
+  "mounts": [
+    {
+      "x": 4.25,
+      "y": 4.25,
+      "head_diameter": 7,
+      "head_to_nearest": [
+        3.35,
+        "J4 body"
+      ],
+      "head_to_edge": 0.75,
+      "head_to_surface_fill": [
+        1.0,
+        "M2_A",
+        1
+      ],
+      "head_to_via": [
+        5.6764,
+        "M2_A"
+      ],
+      "head_to_surface_track": [
+        15.6214,
+        "GND",
+        1
+      ]
+    },
+    {
+      "x": 83.75,
+      "y": 4.25,
+      "head_diameter": 7,
+      "head_to_nearest": [
+        4.09,
+        "J14 body"
+      ],
+      "head_to_edge": 0.75,
+      "head_to_surface_fill": [
+        1.0,
+        "M1_B",
+        1
+      ],
+      "head_to_via": [
+        5.6764,
+        "M1_B"
+      ],
+      "head_to_surface_track": [
+        15.9662,
+        "ADC_B",
+        1
+      ]
+    },
+    {
+      "x": 4.25,
+      "y": 87.75,
+      "head_diameter": 7,
+      "head_to_nearest": [
+        2.8142,
+        "D1 body"
+      ],
+      "head_to_edge": 0.75,
+      "head_to_surface_fill": [
+        0.75,
+        "VM",
+        1
+      ],
+      "head_to_via": [
+        3.5015,
+        "VM"
+      ],
+      "head_to_surface_track": [
+        26.5793,
+        "G5_A",
+        1
+      ]
+    },
+    {
+      "x": 83.75,
+      "y": 87.75,
+      "head_diameter": 7,
+      "head_to_nearest": [
+        2.7575,
+        "D2 body"
+      ],
+      "head_to_edge": 0.75,
+      "head_to_surface_fill": [
+        0.75,
+        "VM",
+        1
+      ],
+      "head_to_via": [
+        3.5015,
+        "VM"
+      ],
+      "head_to_surface_track": [
+        26.2206,
+        "GH1_B",
+        1
+      ]
+    }
+  ],
+  "conservative_package_box_gap": [
+    0.736,
+    "C10",
+    "C12"
+  ],
+  "package_box_contacts": [],
+  "detail": {
+    "C11": {
+      "body_wh": [
+        10.0,
+        10.0
+      ],
+      "nearest_any": [
+        1.2862,
+        "C11 body",
+        "C9 pad2"
+      ],
+      "edge": 1.2
+    },
+    "C12": {
+      "body_wh": [
+        10.0,
+        10.0
+      ],
+      "nearest_any": [
+        0.7362,
+        "C12 body",
+        "C10 pad2"
+      ],
+      "edge": 15.45
+    },
+    "C31": {
+      "body_wh": [
+        10.0,
+        10.0
+      ],
+      "nearest_any": [
+        0.7362,
+        "C31 body",
+        "C29 pad2"
+      ],
+      "edge": 15.45
+    },
+    "C32": {
+      "body_wh": [
+        10.0,
+        10.0
+      ],
+      "nearest_any": [
+        1.2862,
+        "C32 body",
+        "C30 pad2"
+      ],
+      "edge": 1.2
+    },
+    "D1": {
+      "body_wh": [
+        5.9,
+        6.9
+      ],
+      "nearest_any": [
+        4.4859,
+        "D1 pad2",
+        "C12 body"
+      ],
+      "edge": 3.9637
+    },
+    "D2": {
+      "body_wh": [
+        5.9,
+        6.9
+      ],
+      "nearest_any": [
+        4.4859,
+        "D2 pad2",
+        "C31 body"
+      ],
+      "edge": 3.9637
+    },
+    "J1": {
+      "body_wh": [
+        20.32,
+        2.5
+      ],
+      "nearest_any": [
+        1.62,
+        "J1 body",
+        "J4 body"
+      ],
+      "edge": 11.49
+    },
+    "J11": {
+      "body_wh": [
+        20.32,
+        2.5
+      ],
+      "nearest_any": [
+        1.62,
+        "J11 body",
+        "J14 body"
+      ],
+      "edge": 12.19
+    },
+    "J14": {
+      "body_wh": [
+        21.06,
+        18.6
+      ],
+      "nearest_any": [
+        1.62,
+        "J14 body",
+        "J11 body"
+      ],
+      "edge": 0.03
+    },
+    "J2": {
+      "body_wh": [
+        15.5,
+        17.2
+      ],
+      "nearest_any": [
+        13.6944,
+        "J2 body",
+        "C29 pad2"
+      ],
+      "edge": -7.8
+    },
+    "J4": {
+      "body_wh": [
+        21.06,
+        18.6
+      ],
+      "nearest_any": [
+        1.62,
+        "J4 body",
+        "J1 body"
+      ],
+      "edge": 0.03
+    }
+  },
+  "terminals": {
+    "J2": {
+      "mpn": "XT60PW-F30.G.Y",
+      "wire_face": "+Y",
+      "footprint_origin": [
+        44.0,
+        87.4
+      ],
+      "origin_datum": "four-hole centre",
+      "physical_pads": 4,
+      "grid_axis_error_mm": 0.0,
+      "left_as_viewed_from_top": [
+        {
+          "centre": [
+            40.4,
+            84.4
+          ],
+          "bore_type": "ROUND",
+          "bore_wh": [
+            2.95,
+            2.95
+          ],
+          "pad_wh": [
+            4.6,
+            4.6
+          ],
+          "annular_ring": 0.825,
+          "number": "3",
+          "net": "VM"
+        },
+        {
+          "centre": [
+            37.25,
+            90.4
+          ],
+          "bore_type": "SLOT",
+          "bore_wh": [
+            0.85,
+            1.95
+          ],
+          "pad_wh": [
+            1.55,
+            2.55
+          ],
+          "annular_ring": 0.3,
+          "number": "",
+          "net": ""
+        }
+      ],
+      "right_as_viewed_from_top": [
+        {
+          "centre": [
+            47.6,
+            84.4
+          ],
+          "bore_type": "ROUND",
+          "bore_wh": [
+            2.95,
+            2.95
+          ],
+          "pad_wh": [
+            4.6,
+            4.6
+          ],
+          "annular_ring": 0.825,
+          "number": "4",
+          "net": "GND"
+        },
+        {
+          "centre": [
+            50.75,
+            90.4
+          ],
+          "bore_type": "SLOT",
+          "bore_wh": [
+            0.85,
+            1.95
+          ],
+          "pad_wh": [
+            1.55,
+            2.55
+          ],
+          "annular_ring": 0.3,
+          "number": "",
+          "net": ""
+        }
+      ],
+      "minimum_nominal_annular_ring": 0.3,
+      "housing_xyxy": [
+        36.25,
+        82.6,
+        51.75,
+        99.8
+      ],
+      "height_above_pcb": 8.4,
+      "footprint_layer48_xyxy": [
+        36.25,
+        82.6,
+        51.75,
+        99.8
+      ],
+      "wire_face_setback_signed": -7.8,
+      "overhang": 7.8,
+      "issues": [],
+      "requires_incoming_part_verification": true,
+      "body_relative_offset_assumption": [
+        0,
+        3.8
+      ],
+      "retained_tab_hole_to_board_edge": 0.625,
+      "retained_tab_land_to_board_edge": 0.325,
+      "electrical_leads_minimum_annular_ring": 0.825
+    },
+    "J4": {
+      "mpn": "KF135T-10.16-2P",
+      "wire_face": "-Y",
+      "footprint_origin": [
+        22.0,
+        11.45
+      ],
+      "origin_datum": "four-hole centre",
+      "physical_pads": 4,
+      "grid_axis_error_mm": 0,
+      "left_as_viewed_from_top": [
+        {
+          "centre": [
+            16.92,
+            6.37
+          ],
+          "bore_type": "ROUND",
+          "bore_wh": [
+            2.3,
+            2.3
+          ],
+          "pad_wh": [
+            3.3,
+            3.3
+          ],
+          "annular_ring": 0.5,
+          "number": "1",
+          "net": "M2_A"
+        },
+        {
+          "centre": [
+            16.92,
+            16.53
+          ],
+          "bore_type": "ROUND",
+          "bore_wh": [
+            2.3,
+            2.3
+          ],
+          "pad_wh": [
+            3.3,
+            3.3
+          ],
+          "annular_ring": 0.5,
+          "number": "1",
+          "net": "M2_A"
+        }
+      ],
+      "right_as_viewed_from_top": [
+        {
+          "centre": [
+            27.08,
+            6.37
+          ],
+          "bore_type": "ROUND",
+          "bore_wh": [
+            2.3,
+            2.3
+          ],
+          "pad_wh": [
+            3.3,
+            3.3
+          ],
+          "annular_ring": 0.5,
+          "number": "2",
+          "net": "M1_A"
+        },
+        {
+          "centre": [
+            27.08,
+            16.53
+          ],
+          "bore_type": "ROUND",
+          "bore_wh": [
+            2.3,
+            2.3
+          ],
+          "pad_wh": [
+            3.3,
+            3.3
+          ],
+          "annular_ring": 0.5,
+          "number": "2",
+          "net": "M1_A"
+        }
+      ],
+      "minimum_nominal_annular_ring": 0.5,
+      "housing_xyxy": [
+        11.1,
+        0.03,
+        32.16,
+        18.63
+      ],
+      "height_above_pcb": 29.5,
+      "footprint_layer48_xyxy": [
+        11.1,
+        0.03,
+        32.16,
+        18.63
+      ],
+      "wire_face_setback_signed": 0.03,
+      "overhang": 0,
+      "issues": []
+    },
+    "J14": {
+      "mpn": "KF135T-10.16-2P",
+      "wire_face": "-Y",
+      "footprint_origin": [
+        66.0,
+        11.45
+      ],
+      "origin_datum": "four-hole centre",
+      "physical_pads": 4,
+      "grid_axis_error_mm": 0,
+      "left_as_viewed_from_top": [
+        {
+          "centre": [
+            60.92,
+            6.37
+          ],
+          "bore_type": "ROUND",
+          "bore_wh": [
+            2.3,
+            2.3
+          ],
+          "pad_wh": [
+            3.3,
+            3.3
+          ],
+          "annular_ring": 0.5,
+          "number": "1",
+          "net": "M2_B"
+        },
+        {
+          "centre": [
+            60.92,
+            16.53
+          ],
+          "bore_type": "ROUND",
+          "bore_wh": [
+            2.3,
+            2.3
+          ],
+          "pad_wh": [
+            3.3,
+            3.3
+          ],
+          "annular_ring": 0.5,
+          "number": "1",
+          "net": "M2_B"
+        }
+      ],
+      "right_as_viewed_from_top": [
+        {
+          "centre": [
+            71.08,
+            6.37
+          ],
+          "bore_type": "ROUND",
+          "bore_wh": [
+            2.3,
+            2.3
+          ],
+          "pad_wh": [
+            3.3,
+            3.3
+          ],
+          "annular_ring": 0.5,
+          "number": "2",
+          "net": "M1_B"
+        },
+        {
+          "centre": [
+            71.08,
+            16.53
+          ],
+          "bore_type": "ROUND",
+          "bore_wh": [
+            2.3,
+            2.3
+          ],
+          "pad_wh": [
+            3.3,
+            3.3
+          ],
+          "annular_ring": 0.5,
+          "number": "2",
+          "net": "M1_B"
+        }
+      ],
+      "minimum_nominal_annular_ring": 0.5,
+      "housing_xyxy": [
+        55.1,
+        0.03,
+        76.16,
+        18.63
+      ],
+      "height_above_pcb": 29.5,
+      "footprint_layer48_xyxy": [
+        55.1,
+        0.03,
+        76.16,
+        18.63
+      ],
+      "wire_face_setback_signed": 0.03,
+      "overhang": 0,
+      "issues": []
+    }
+  },
+  "board_with_terminal_bodies_xyxy": [
+    0,
+    0,
+    88.0,
+    99.8
+  ],
+  "board_with_terminal_bodies_wh": [
+    88.0,
+    99.8
+  ],
+  "expected_connector_count": true,
+  "pad_source": "Embedded .epcb2 pad geometry",
+  "route_sources": {
+    "fills": 246,
+    "vias": 814,
+    "tracks": 562,
+    "planes": 3,
+    "plated_pads": 34,
+    "plated_slots": 2
+  },
+  "mounting_holes": [
+    [
+      4.25,
+      4.25,
+      3.2
+    ],
+    [
+      83.75,
+      4.25,
+      3.2
+    ],
+    [
+      4.25,
+      87.75,
+      3.2
+    ],
+    [
+      83.75,
+      87.75,
+      3.2
+    ]
+  ],
+  "numbered_electrical_pads": 352,
+  "unnumbered_mounting_pads": 2,
+  "matches_r5_outline_and_mounts": true,
+  "max_cli_pad_center_axis_delta_mm": 0.001267,
+  "overhang_allowance_mm": 7.8,
+  "mechanical_conflict": false
+}

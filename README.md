@@ -8,10 +8,13 @@
 
 | PCB 版次 | 嘉立创 EDA 专业版导入文件 | 说明 |
 | --- | --- | --- |
+| R5 XT60 母座版 · 88 × 92 mm | [下载 R5.epro2](https://raw.githubusercontent.com/Melody-ly/DRV8701E-Dual-EDA/main/hardware/R5/DRV8701E-Dual-R5.epro2) | [接线、封装和验收](hardware/R5/)。接 12 V 电源板引出的 XT60 公头。须外部限流，原大电流目标不适用 |
 | R4 螺钉端子版 · 88 × 99.5 mm | [下载 R4.epro2](https://raw.githubusercontent.com/Melody-ly/DRV8701E-Dual-EDA/main/hardware/R4/DRV8701E-Dual-R4.epro2) | [接线、导入、BOM 和验收](hardware/R4/)。共用一组电池输入，两组电机输出。三只两位端子，待实板验证 |
 | R3 直焊版 · 88 × 67.5 mm | [下载 R3.epro2](https://raw.githubusercontent.com/Melody-ly/DRV8701E-Dual-EDA/main/hardware/R3/DRV8701E-Dual-R3.epro2) | [接线、原理图、BOM、导入和验证](hardware/R3/)。一对共用电源，另两对各接一台电机。待实板验证 |
 | R2 紧凑版 · 100 × 99 mm | [下载 R2.epro2](https://raw.githubusercontent.com/Melody-ly/DRV8701E-Dual-EDA/main/hardware/R2/DRV8701E-Dual-R2.epro2) | [布局、安装孔位与导入检查](hardware/R2/)。同工况冷态导通损耗估算增加约 12%，待实板验证 |
 | R1 参赛版 · 160 × 88 mm | [下载 R1.epro2](https://raw.githubusercontent.com/Melody-ly/DRV8701E-Dual-EDA/main/hardware/DRV8701E-Dual-R1.epro2) | 六孔安装。参赛录像和本页以下的重放步骤、检查结果对应 R1 |
+
+**选用 R5 时，请按 [R5 接线表](hardware/R5/#接线) 操作。** 电源板输出的 12 V 经一只 XT60PW-F30.G.Y 母座 J2 同时供两路全桥。限流值待定，单路斩波无法保护共用输入。接入电池前需核实外部总限流、直流熔断保护和回灌能力。母座朝板外伸出约 7.8 mm，未插合的名义总投影约 88 × 99.8 mm。
 
 **选用 R4 时，请按 [R4 接线表](hardware/R4/) 操作。** J2 接电池，J4 和 J14 各接一台电机。电机的两根线都由全桥驱动。整板 120 A 为双路同时各 60 A、每分钟 1 秒的设计目标。[端子和阻焊](hardware/R4/mech/) 与 [分流和温升风险](hardware/R4/model/) 仍需实物验证。需要低矮直焊线束时可选 [R3](hardware/R3/#接线)。
 
